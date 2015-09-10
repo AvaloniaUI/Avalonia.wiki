@@ -2,7 +2,7 @@
 - Get things up and running **(done)**
 
 ## Alpha 2
-- Fix *nix support  **(done)**
+- Fix \*nix support  **(done)**
 - Clipboard **(done)**
 - Set Cursor (i.e. mouse pointer) **(done)**
 - Basic VS Designer
