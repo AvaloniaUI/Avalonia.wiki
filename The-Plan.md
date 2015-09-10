@@ -17,18 +17,18 @@
 ## Beta 1
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
-- Global menu (Mac OS/Ubuntu)
-- Simple expression support in bindings (at least “!” negation)
+- Missing controls (WrapPanel, UniformGrid, DockPanel, ComboBox, Slider etc)
+- ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - VirtualizingPanel
 - DPI awareness
 - Write a polished sample app
 
 ## Beta 2
+- Global menu (Mac OS/Ubuntu)
 - Rich text editor
-- Missing controls (WrapPanel, UniformGrid, DockPanel, ComboBox, Slider etc)
-- ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - Simple PerspexProperties (i.e. read from backing field but allow class to raise changed event)
 - Readonly PerspexProperties
+- Simple expression support in bindings (at least “!” negation)
 
 ## Beta 3
 - iOS Support
