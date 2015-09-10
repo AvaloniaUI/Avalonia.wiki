@@ -21,6 +21,7 @@
 - Simple expression support in bindings (at least “!” negation)
 - VirtualizingPanel
 - DPI awareness
+- Write a polished sample app
 
 ## Beta 2
 - Rich text editor
