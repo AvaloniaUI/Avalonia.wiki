@@ -44,7 +44,13 @@
 
 
 
-## Stuff we might want but not need to release 1.0
+## Stuff we might want but not need to release 1.0 (Read: up for grabs)
+
+- Ribbon
+- DataGrid
+
+
+## Stuff we aren't sure we need
 
 - Universal like support (one app runs on all) IBD
 - QML-style markup
