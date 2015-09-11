@@ -7,7 +7,7 @@
 - Set Cursor (i.e. mouse pointer) **(done)**
 - Basic VS Designer
 - Routed commands (or something better)
-- HTML View (See https://htmlrenderer.codeplex.com/)
+- HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
 
 ## Alpha 3 (planned: early October)
 - WPF-like XAML bindings with MultiBinding, converters and stuff
