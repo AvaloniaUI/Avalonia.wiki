@@ -1,7 +1,7 @@
-## Alpha 1 (released)
+## Alpha 1 (released: 2015-08-28)
 - Get things up and running **(done)**
 
-## Alpha 2
+## Alpha 2 (planned: mid-September)
 - Fix \*nix support  **(done)**
 - Clipboard **(done)**
 - Set Cursor (i.e. mouse pointer) **(done)**
@@ -9,13 +9,13 @@
 - Routed commands (or something better)
 - HTML View (See https://htmlrenderer.codeplex.com/)
 
-## Alpha 3
+## Alpha 3 (planned: early October)
 - WPF-like XAML bindings with MultiBinding, converters and stuff
 - Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)
 - Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 
-## Beta 1
+## Beta 1 (planned: mid-November)
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
 - Missing controls (WrapPanel, UniformGrid, DockPanel, ComboBox, Slider etc)
@@ -24,21 +24,21 @@
 - DPI awareness
 - Write a polished sample app
 
-## Beta 2
+## Beta 2 (planned: mid-December)
 - Global menu (Mac OS/Ubuntu)
 - Rich text editor
 - Simple PerspexProperties (i.e. read from backing field but allow class to raise changed event)
 - Readonly PerspexProperties
 - Simple expression support in bindings (at least “!” negation)
 
-## Beta 3
+## Beta 3 (planned: February 2016)
 - iOS Support
 - Android Support
 - Touch support (gestures etc)
 - Platform-dependant default themes for native look&feel.
 - Custom mouse cursors
 
-## RC
+## RC (planned: April 2016)
 - Optimize layout
 - Optimize rendering
 
