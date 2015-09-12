@@ -10,6 +10,7 @@
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
 
 ## Alpha 3 (planned: early October)
+- Task support in PerspexProperty
 - WPF-like XAML bindings with MultiBinding, converters and stuff
 - Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)
 - Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)
