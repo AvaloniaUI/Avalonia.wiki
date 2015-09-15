@@ -6,8 +6,8 @@
 - Clipboard **(done)**
 - Set Cursor (i.e. mouse pointer) **(done)**
 - Basic VS Designer
-- Routed commands (or something better)
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
+- XAML Styles
 
 ## Alpha 3 (planned: early October)
 - Task support in PerspexProperty
@@ -15,6 +15,7 @@
 - Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)
 - Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
+- Mouse Transparency
 
 ## Beta 1 (planned: mid-November)
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
@@ -26,6 +27,7 @@
 - Write a polished sample app
 
 ## Beta 2 (planned: mid-December)
+- Routed commands (or something better)
 - Global menu (Mac OS/Ubuntu)
 - Rich text editor
 - Simple PerspexProperties (i.e. read from backing field but allow class to raise changed event)
