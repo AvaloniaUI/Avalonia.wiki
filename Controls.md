@@ -1,0 +1,52 @@
+**Can be ported**
+- [Canvas](https://github.com/mono/moon/blob/master/class/System.Windows/System.Windows.Controls/Canvas.cs)
+- [ComboBox](https://github.com/mono/moon/blob/master/class/System.Windows/System.Windows.Controls/ComboBox.cs)
+- [DatePicker](https://github.com/mono/moon/tree/master/class/Microsoft.SilverlightControls/Controls/Extended/Src/DatePicker)
+- [Calendar](https://github.com/mono/moon/tree/master/class/Microsoft.SilverlightControls/Controls/Extended/Src/Calendar)
+- [DataGrid](https://github.com/mono/moon/tree/master/class/Microsoft.SilverlightControls/Controls/Data/src/DataGrid)
+
+**Need to be implemented**
+- File dialogs
+
+**Implemented/Partially implemented**
+- Button
+- ToggleButton
+- CheckBox
+- RadioButton
+- ContentControl
+- Control
+- Controls
+- Deck
+- Decorator
+- DropDown
+- Image
+- ItemsControl
+- ListBox
+- ListBoxItem
+- Menu
+- MenuItem
+- Panel
+- StackPanel
+- Grid
+- Presenters.ContentPresenter
+- Presenters.DeckPresenter
+- Presenters.ItemsPresenter
+- Primitives.HeaderedContentControl
+- Primitives.HeaderedItemsControl
+- Primitives.Popup
+- Primitives.RangeBase
+- Primitives.SelectingItemsControl
+- Primitives.TabStrip
+- Primitives.TemplatedControl
+- Primitives.Thumb
+- Primitives.Track
+- ScrollViewer
+- TabControl
+- TabItem
+- TextBlock
+- TextBox
+- ToolTip
+- TopLevel
+- TreeView
+- TreeViewItem
+- UserControl
