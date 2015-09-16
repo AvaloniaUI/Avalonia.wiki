@@ -7,7 +7,8 @@
 - Set Cursor (i.e. mouse pointer) **(done)**
 - Basic VS Designer **(implemented, now testing)**
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
-- XAML Styles
+- XAML Styles **(done)**
+- New control showcase
 
 ## Alpha 3 (planned: early October)
 - Task support in PerspexProperty
