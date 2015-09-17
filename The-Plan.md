@@ -12,7 +12,7 @@
 - New control showcase
 - VisualBrush **(done for Direct2D)**
 - DropDown with Control items **(done for Direct2D)**
-- ImageBrush (hopefully implemented for this, otherwise push to Alpha 3)
+- ImageBrush **(done for Direct2D)**
 
 ## Alpha 3 (planned: early October)
 - Task support in PerspexProperty
