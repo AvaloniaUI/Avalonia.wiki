@@ -9,8 +9,8 @@
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
 - XAML Styles **(done)**
 - New control showcase
-- VisualBrush **(done)**
-- DropDown with Control items **(done)**
+- VisualBrush **(done for Direct2D)**
+- DropDown with Control items **(done for Direct2D)**
 
 ## Alpha 3 (planned: early October)
 - Task support in PerspexProperty
