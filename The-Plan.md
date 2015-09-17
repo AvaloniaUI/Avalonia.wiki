@@ -4,6 +4,7 @@
 ## Alpha 2 (planned: mid-September)
 - Fix \*nix support  **(done)**
 - Clipboard **(done)**
+- Fixed XAML binding **(done)**
 - Set Cursor (i.e. mouse pointer) **(done)**
 - Basic VS Designer **(implemented, now testing)**
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
