@@ -21,6 +21,7 @@
 - Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - Mouse Transparency
+- ComboBox
 
 ## Beta 1 (planned: mid-November)
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
