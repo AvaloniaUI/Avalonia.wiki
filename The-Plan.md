@@ -13,6 +13,8 @@
 - VisualBrush **(done)**
 - DropDown with Control items **(done)**
 - ImageBrush **(done)**
+- Canvas **(done)**
+- DockPanel
 
 ## Alpha 3 (planned: early October)
 - Task support in PerspexProperty
