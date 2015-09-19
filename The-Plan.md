@@ -17,6 +17,7 @@
 - DockPanel
 
 ## Alpha 3 (planned: early October)
+- Implement control Templates in XAML
 - Task support in PerspexProperty
 - WPF-like XAML bindings with MultiBinding, converters and stuff
 - Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)
