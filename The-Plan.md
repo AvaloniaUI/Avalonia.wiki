@@ -26,6 +26,7 @@
 - ComboBox
 
 ## Beta 1 (planned: mid-November)
+- An ICON
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
 - Missing controls (WrapPanel, UniformGrid, DockPanel, ComboBox, Slider etc)
