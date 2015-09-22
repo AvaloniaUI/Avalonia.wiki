@@ -1,7 +1,7 @@
 ## Alpha 1 (released: 2015-08-28)
 - Get things up and running **(done)**
 
-## Alpha 2 (planned: mid-September)
+## Alpha 2 (released: 2015-09-22)
 - Fix \*nix support  **(done)**
 - Clipboard **(done)**
 - Fixed XAML binding **(done)**
@@ -9,15 +9,15 @@
 - Basic VS Designer **(implemented, now testing)**
 - HTML View (See https://htmlrenderer.codeplex.com/) **(done)** (partially, still need some subsystems like context menus, stream image loading and image brushes)
 - XAML Styles **(done)**
-- New control showcase
+- New control showcase **(done)**
 - VisualBrush **(done)**
 - DropDown with Control items **(done)**
 - ImageBrush **(done)**
 - Canvas **(done)**
 
 ## Alpha 3 (planned: early October)
-- DockPanel
-- RadialGradient
+- DockPanel **(done)**
+- RadialGradient **(done)**
 - Implement control Templates in XAML
 - Task support in PerspexProperty
 - WPF-like XAML bindings with MultiBinding, converters and stuff
@@ -69,5 +69,4 @@
 
 - Universal like support (one app runs on all) IBD
 - QML-style markup
-
 
