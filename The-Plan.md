@@ -26,6 +26,7 @@
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - Mouse Transparency
 - ComboBox
+- ListBox multi-selection
 
 ## Beta 1 (planned: mid-November)
 - An ICON
