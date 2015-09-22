@@ -32,11 +32,10 @@
 - An ICON
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
-- Missing controls (WrapPanel, UniformGrid, DockPanel, ComboBox, Slider etc)
+- Missing controls (WrapPanel, UniformGrid, Slider etc)
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - VirtualizingPanel
 - DPI awareness
-- Write a polished sample app
 
 ## Beta 2 (planned: mid-December)
 - Routed commands (or something better)
