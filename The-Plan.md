@@ -14,9 +14,10 @@
 - DropDown with Control items **(done)**
 - ImageBrush **(done)**
 - Canvas **(done)**
-- DockPanel
 
 ## Alpha 3 (planned: early October)
+- DockPanel
+- RadialGradient
 - Implement control Templates in XAML
 - Task support in PerspexProperty
 - WPF-like XAML bindings with MultiBinding, converters and stuff
