@@ -27,6 +27,7 @@
 - Mouse Transparency
 - ComboBox
 - ListBox multi-selection
+- File dialogs
 
 ## Beta 1 (planned: mid-November)
 - An ICON
