@@ -1,4 +1,4 @@
-1) Add `https://www.myget.org/F/perspex-nightly/api/v2/Packages` to your package sources
+1) Add `https://www.myget.org/F/perspex-nightly/api/v2` to your package sources
 ![Package sources](http://i.imgur.com/R5c0HkP.png)
 
 2) Update your package using Perspex feed
