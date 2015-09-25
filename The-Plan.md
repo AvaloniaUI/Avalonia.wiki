@@ -25,8 +25,8 @@
 - [Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)](https://github.com/Perspex/Perspex/issues/200)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
-- ComboBox
-- ListBox multi-selection
+- [ComboBox](https://github.com/Perspex/Perspex/issues/205)
+- [ListBox multi-selection](https://github.com/Perspex/Perspex/issues/206)
 - File dialogs **(done**)
 
 ## Beta 1 (planned: mid-November)
