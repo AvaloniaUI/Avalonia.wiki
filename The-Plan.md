@@ -37,6 +37,7 @@
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - VirtualizingPanel
 - DPI awareness
+- Animated GIF support
 
 ## Beta 2 (planned: mid-December)
 - Routed commands (or something better)
