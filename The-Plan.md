@@ -18,16 +18,16 @@
 ## Alpha 3 (planned: early October)
 - DockPanel **(done)**
 - RadialGradient **(done)**
-- Implement control Templates in XAML
+- (Implement control Templates in XAML)[https://github.com/Perspex/Perspex/issues/202]
 - Task support in PerspexProperty
 - WPF-like XAML bindings with MultiBinding, converters and stuff
 - Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)
-- Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)
+- [Keyboard shortcuts (KeyGesture + KeyPreview should be sufficient)](https://github.com/Perspex/Perspex/issues/200)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
-- Mouse Transparency
+- [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
 - ComboBox
 - ListBox multi-selection
-- File dialogs
+- File dialogs **(done**)
 
 ## Beta 1 (planned: mid-November)
 - An ICON
