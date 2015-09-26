@@ -54,4 +54,21 @@ Ornamental rock. 16 million search results.
 
 Is awesome
 
+**Crusader**
+
+We're already.
+
+**OmniLight, Omni-**
+
+"Omni" is a prefix defining cross-platform very well.
+
+**Spark**
+
+Catchy.
+
+**Blacksun, BlackSun, Black Sun**
+
+Cool, very graphical, feels like of powerful thing
+
+___
 Note: @Grokys holds the veto!
