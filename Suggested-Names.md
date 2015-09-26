@@ -23,6 +23,7 @@ A mineral, so it comes with a [free logo concept](https://www.google.com/search?
 A mineral, so it comes with a [free logo concept](https://www.google.com/search?q=ametrine&tbm=isch).  585,000 search results. [Ametrine](https://github.com/Ametrine) GitHub org is reserved by us.
 
 **Aurora**
+
 Latin word for dawn, term with connotations of beautifulness. Also a name for women. 16 million search results.
 
 **Stratos**
