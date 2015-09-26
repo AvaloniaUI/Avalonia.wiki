@@ -10,6 +10,8 @@ Is a particle, so it comes with a free logo concept. Github name is occupied. 5,
 
 **Ferro**
 
+Name for steel (from latin "ferrum"). Used by corporate http://www.ferro.com/.
+
 **Avalonia**
 
 Ancient continent name. 262,000 search results. Might be confused with Avalon aka WPF.
