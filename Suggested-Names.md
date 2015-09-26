@@ -2,6 +2,7 @@ Here are some candidate names to replace Perspex, they are not listed in any ord
 
 * Neutrino
 * Vitro
+* Ferro
 * Avalonia
 * Citrine
 * Ametrine 
@@ -10,3 +11,4 @@ Here are some candidate names to replace Perspex, they are not listed in any ord
 * Tempest
 * Halogen
 * Iris
+* Jade
