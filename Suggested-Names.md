@@ -38,6 +38,8 @@ https://github.com/Tempest.
 
 **Halogen**
 
+Group of chemical elements characterized for being used in light elements like headlights. 9.6 million search results.
+
 **Iris**
 
 http://www.iris.edu/hq/. Comes with a [free logo concept](https://www.google.com/search?q=iris&tbm=isch). 260,000,000 search result.
