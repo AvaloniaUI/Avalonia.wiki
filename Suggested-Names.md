@@ -3,4 +3,5 @@ Here are some candidate names to replace Perspex, they are not listed in any ord
 * Neutrino
 * Vitro
 * Avalonia
+* Citrine
 * Ametrine 
