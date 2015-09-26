@@ -46,4 +46,6 @@ http://www.iris.edu/hq/. Comes with a [free logo concept](https://www.google.com
 
 **Jade**
 
+Ornamental rock
+
 Note: @Grokys holds the veto!
