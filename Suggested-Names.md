@@ -29,10 +29,16 @@ A mineral, so it comes with a [free logo concept](https://www.google.com/search?
 https://www.stratos.com/. "Infinite Stratos" is also some harem anime name, I'm not sure if we want assiciations with *that*. 17,200,000 search results
 
 **Tempest**
+>TEMPEST is a National Security Agency specification and NATO certification referring to spying on information systems.
+
+https://github.com/Tempest. 
+35,200,000 search results
 
 **Halogen**
 
 **Iris**
+
+http://www.iris.edu/hq/. Comes with a [free logo concept](https://www.google.com/search?q=iris&tbm=isch). 260,000,000 search result.
 
 **Jade**
 
