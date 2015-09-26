@@ -2,17 +2,38 @@ Here are some candidate names to replace Perspex, they are not listed in any ord
 
 Name, GitHub Repos, Companys, Google results, .org avail, variations
 
-* Neutrino
-* Vitro, 56, 1, 75m, (Vitra, Vidro, Vidra, Vitrum)
-* Ferro
-* Avalonia
-* Citrine
-* Ametrine 
-* Aurora
-* Stratos
-* Tempest
-* Halogen
-* Iris
-* Jade
+**Neutrino**
+
+Is a particle, so it comes with a free logo concept. Github name is occupied. 5,330,000 search results
+
+**Vitro, 56, 1, 75m, (Vitra, Vidro, Vidra, Vitrum)**
+
+**Ferro**
+
+**Avalonia**
+
+Ancient continent name. 262,000 search results. Might be confused with Avalon aka WPF.
+
+**Citrine**
+
+A mineral, so it comes with a [free logo concept](https://www.google.com/search?q=citrine&tbm=isch).  16,300,000 search results. [Citrine](https://github.com/Citrine) is somebody's GitHub account. CitrineUI is reserved by us.
+
+**Ametrine** 
+
+A mineral, so it comes with a [free logo concept](https://www.google.com/search?q=ametrine&tbm=isch).  585,000 search results. [Ametrine](https://github.com/Ametrine) GitHub org is reserved by us.
+
+**Aurora**
+
+**Stratos**
+
+https://www.stratos.com/. "Infinite Stratos" is also some harem anime name, I'm not sure if we want assiciations with *that*. 17,200,000 search results
+
+**Tempest**
+
+**Halogen**
+
+**Iris**
+
+**Jade**
 
 Note: @Grokys holds the veto!
