@@ -50,4 +50,8 @@ http://www.iris.edu/hq/. Comes with a [free logo concept](https://www.google.com
 
 Ornamental rock. 16 million search results.
 
+** Mahou Shoujo Hyperdimensional Wild Agaporni Magica **
+
+Is awesome
+
 Note: @Grokys holds the veto!
