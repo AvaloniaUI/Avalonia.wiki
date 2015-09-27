@@ -56,7 +56,7 @@ Is awesome
 
 **Crusader**
 
-We're already.
+We're all crusaders already.
 
 **OmniLight, Omni-**
 
