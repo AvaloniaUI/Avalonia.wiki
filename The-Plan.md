@@ -22,7 +22,7 @@
 - [Task support in PerspexProperty](https://github.com/Perspex/Perspex/issues/203)
 - WPF-like XAML bindings with MultiBinding, converters and stuff
 - [Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)](https://github.com/Perspex/Perspex/issues/204)
-- Key bindings **(done)**
+- Key bindings and keyboard shortcuts **(done)**
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
 - [ComboBox](https://github.com/Perspex/Perspex/issues/205)
@@ -32,7 +32,6 @@
 
 ## Beta 1 (planned: mid-November)
 - An ICON
-- [Keyboard shortcuts (auto-registration in toplevel's KeyBindings](https://github.com/Perspex/Perspex/issues/200)
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
 - Missing controls (WrapPanel, UniformGrid, Slider etc)
