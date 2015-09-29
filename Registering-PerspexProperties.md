@@ -8,6 +8,7 @@ properties which get/set the appropriate `PerspexProperty`.
 
 Here's how the `Border` control defines its `Background` property:
 
+```c#
     public static readonly PerspexProperty<Brush> BackgroundProperty =
         PerspexProperty.Register<Border, Brush>(nameof(Background));
 
@@ -16,6 +17,7 @@ Here's how the `Border` control defines its `Background` property:
         get { return GetValue(BackgroundProperty); }
         set { SetValue(BackgroundProperty, value); }
     }
+```
 
 The `PerspexProperty.Register` method also accepts a number of other parameters:
 
@@ -37,6 +39,8 @@ Sometimes the property you want to add to your control already exists on another
 control, `Background` being a good example. To register a property defined on
 another control, you call `PerspexProperty.AddOwner`:
 
+
+```c#
     public static readonly PerspexProperty<Brush> BackgroundProperty =
         Border.BackgroundProperty.AddOwner<Panel>();
 
@@ -45,6 +49,7 @@ another control, you call `PerspexProperty.AddOwner`:
         get { return GetValue(BackgroundProperty); }
         set { SetValue(BackgroundProperty, value); }
     }
+```
 
 *Note: Unlike WPF, a property must be registered on a class otherwise it cannot
 be set on an object of that class.*
@@ -55,7 +60,7 @@ To create a readonly `PerspexProperty` you use the
 `PerspexProperty.RegisterDirect` method. Here is how `Visual` registers the
 readonly `Bounds` property:
 
-```
+```c#
     public static readonly PerspexProperty<Rect> BoundsProperty =
         PerspexProperty.RegisterDirect<Visual, Rect>(
             nameof(Bounds),
@@ -89,7 +94,7 @@ with standard `PerspexProperties` is unnecessary.
 
 Here is how `ItemsControl.Items` is registered:
 
-```
+```c#
     public static readonly PerspexProperty<IEnumerable> ItemsProperty =
         PerspexProperty.RegisterDirect<ItemsControl, IEnumerable>(
             nameof(Items),
