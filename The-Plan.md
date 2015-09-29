@@ -20,6 +20,7 @@
 - RadialGradient **(done)**
 - File dialogs **(done)**
 - Key bindings and keyboard shortcuts **(done)**
+- [Read-only/Direct Perspex properties](https://github.com/Perspex/Perspex/issues/173) **(done)**
 - [Implement control Templates in XAML](https://github.com/Perspex/Perspex/issues/202)
 - [Task support in PerspexProperty](https://github.com/Perspex/Perspex/issues/203)
 - WPF-like XAML bindings with MultiBinding, converters and stuff
@@ -28,7 +29,6 @@
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
 - [ComboBox](https://github.com/Perspex/Perspex/issues/205)
 - [ListBox multi-selection](https://github.com/Perspex/Perspex/issues/206)
-- Read-only/Direct Perspex properties
 
 ## Beta 1 (planned: mid-November)
 - An ICON
