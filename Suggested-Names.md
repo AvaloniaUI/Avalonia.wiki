@@ -61,6 +61,7 @@ We're all crusaders already.
 **OmniLight, Omni-**
 
 "Omni" is a prefix defining cross-platform very well.
+There is [some dude with OmniLite nickname](https://github.com/OmniLight)
 
 **Spark**
 
