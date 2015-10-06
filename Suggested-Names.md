@@ -59,6 +59,8 @@ Is awesome
 
 We're all crusaders already.
 
+[Software](http://www.krusader.org/)
+
 **OmniLight, Omni-**
 
 "Omni" is a prefix defining cross-platform very well.
@@ -68,9 +70,13 @@ There is [some dude with OmniLite nickname](https://github.com/OmniLight)
 
 Catchy.
 
+[Software](http://spark.apache.org/)
+
 **Blacksun, BlackSun, Black Sun**
 
 Cool, very graphical, feels like of powerful thing
+
+www.blacksun.ca - web hosting
 
 ___
 Note: @Grokys holds the veto!
