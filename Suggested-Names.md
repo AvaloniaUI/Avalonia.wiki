@@ -7,6 +7,7 @@ Name, GitHub Repos, Companys, Google results, .org avail, variations
 Is a particle, so it comes with a free logo concept. Github name is occupied. 5,330,000 search results
 
 **Vitro, 56, 1, 75m, (Vitra, Vidro, Vidra, Vitrum)**
+Most GitHub names are occupied, Vitra is reserved by us. Used by corporate http://www.vitro.com/ https://www.vitra.com/
 
 **Ferro**
 
