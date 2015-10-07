@@ -19,7 +19,7 @@ Ancient continent name. 262,000 search results. Might be confused with Avalon ak
 
 **Citrine**
 
-A mineral, so it comes with a [free logo concept](https://www.google.com/search?q=citrine&tbm=isch).  16,300,000 search results. [Citrine](https://github.com/Citrine) is somebody's GitHub account. CitrineUI is reserved by us.
+A mineral, so it comes with a [free logo concept](https://www.google.com/search?q=citrine&tbm=isch).  16,300,000 search results. [Citrine](https://github.com/Citrine) is somebody's GitHub account (unused). CitrineUI is reserved by us.
 
 **Ametrine** 
 
