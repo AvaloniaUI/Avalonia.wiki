@@ -23,8 +23,8 @@
 - [Read-only/Direct Perspex properties](https://github.com/Perspex/Perspex/issues/173) **(done)**
 - [Task support in PerspexProperty](https://github.com/Perspex/Perspex/issues/203) **(done)**
 - [ListBox multi-selection](https://github.com/Perspex/Perspex/issues/206) **(done)**
-- [Implement control Templates in XAML](https://github.com/Perspex/Perspex/issues/202)
-- WPF-like XAML bindings with MultiBinding, converters and stuff
+- [Implement control Templates in XAML](https://github.com/Perspex/Perspex/issues/202) **(done)**
+- WPF-like XAML bindings with MultiBinding, converters and stuff **(basic support done)**
 - [Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)](https://github.com/Perspex/Perspex/issues/204)
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
