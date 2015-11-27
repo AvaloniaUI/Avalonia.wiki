@@ -54,6 +54,7 @@
 - Touch support (gestures etc)
 - Platform-dependant default themes for native look&feel.
 - Custom mouse cursors
+- Proper animation system (based on e.g. https://w3c.github.io/web-animations/)
 
 ## RC (planned: April 2016)
 - Optimize layout
