@@ -15,7 +15,7 @@
 - ImageBrush **(done)**
 - Canvas **(done)**
 
-## Alpha 3 (planned: early October)
+## Alpha 3
 - DockPanel **(done)**
 - RadialGradient **(done)**
 - File dialogs **(done)**
@@ -25,12 +25,14 @@
 - [ListBox multi-selection](https://github.com/Perspex/Perspex/issues/206) **(done)**
 - [Implement control Templates in XAML](https://github.com/Perspex/Perspex/issues/202) **(done)**
 - WPF-like XAML bindings with MultiBinding, converters and stuff **(basic support done)**
-- [Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)](https://github.com/Perspex/Perspex/issues/204)
+- [Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)](https://github.com/Perspex/Perspex/issues/204) **(done)**
 - Styling (set Dark/Light theme etc for sections of app) (requires style variables)
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
 - [ComboBox](https://github.com/Perspex/Perspex/issues/205)
+- Initial iOS Support **(done)**
+- Initial Android Support **(done)**
 
-## Beta 1 (planned: mid-November)
+## Beta 1
 - An ICON
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
@@ -39,8 +41,9 @@
 - VirtualizingPanel
 - DPI awareness
 - Animated GIF support
+- Touch support (gestures etc)
 
-## Beta 2 (planned: mid-December)
+## Beta 2
 - Routed commands (or something better)
 - Global menu (Mac OS/Ubuntu)
 - Rich text editor
@@ -48,10 +51,7 @@
 - Readonly PerspexProperties
 - Simple expression support in bindings (at least “!” negation)
 
-## Beta 3 (planned: February 2016)
-- iOS Support
-- Android Support
-- Touch support (gestures etc)
+## Beta 3
 - Platform-dependant default themes for native look&feel.
 - Custom mouse cursors
 - Proper animation system (based on e.g. https://w3c.github.io/web-animations/)
