@@ -56,7 +56,7 @@
 - Custom mouse cursors
 - Proper animation system (based on e.g. https://w3c.github.io/web-animations/)
 
-## RC (planned: April 2016)
+## RC
 - Optimize layout
 - Optimize rendering
 
