@@ -36,7 +36,7 @@
 - An ICON
 - Font infrastructure. FontFamily, Font, GlyphTypeface, etc
 - TextBlock that can accept formatting (with markup?)
-- Missing controls (WrapPanel, UniformGrid, Slider etc)
+- Missing controls (UniformGrid, Slider etc)
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - VirtualizingPanel
 - DPI awareness
