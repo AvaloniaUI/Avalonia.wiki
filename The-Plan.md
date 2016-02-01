@@ -31,6 +31,9 @@
 - [ComboBox](https://github.com/Perspex/Perspex/issues/205)
 - Initial iOS Support **(done)**
 - Initial Android Support **(done)**
+- Simple PerspexProperties (i.e. read from backing field but allow class to raise changed event) **(done)**
+- Readonly PerspexProperties **(done)**
+- Simple expression support in bindings (at least “!” negation) **(done)**
 
 ## Beta 1
 - An ICON
@@ -38,7 +41,7 @@
 - TextBlock that can accept formatting (with markup?)
 - Missing controls (UniformGrid, Slider etc)
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
-- VirtualizingPanel
+- Virtualizing list controls
 - DPI awareness
 - Animated GIF support
 - Touch support (gestures etc)
@@ -47,9 +50,6 @@
 - Routed commands (or something better)
 - Global menu (Mac OS/Ubuntu)
 - Rich text editor
-- Simple PerspexProperties (i.e. read from backing field but allow class to raise changed event)
-- Readonly PerspexProperties
-- Simple expression support in bindings (at least “!” negation)
 
 ## Beta 3
 - Platform-dependant default themes for native look&feel.
