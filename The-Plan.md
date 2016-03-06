@@ -26,7 +26,7 @@
 - [Implement control Templates in XAML](https://github.com/Perspex/Perspex/issues/202) **(done)**
 - WPF-like XAML bindings with MultiBinding, converters and stuff **(basic support done)**
 - [Undo/Redo in TextBox (at first just store one previous state from seconds ago/before paste/etc)](https://github.com/Perspex/Perspex/issues/204) **(done)**
-- Styling (set Dark/Light theme etc for sections of app) (requires style variables)
+- Styling (set Dark/Light theme etc for sections of app) (requires style variables) **(done)**
 - [Mouse Transparency](https://github.com/Perspex/Perspex/issues/201)
 - [ComboBox](https://github.com/Perspex/Perspex/issues/205)
 - Initial iOS Support **(done)**
@@ -42,7 +42,7 @@
 - Missing controls (UniformGrid, Slider etc)
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
 - Virtualizing list controls
-- DPI awareness
+- DPI awareness **(done barring #445)**
 - Animated GIF support
 - Touch support (gestures etc)
 
