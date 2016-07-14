@@ -38,4 +38,13 @@ Then, we could have `AppBuilder.UsePlatformDetect` use the attributes of any ass
 To avoid inconsistencies in choices of rendering and windowing systems, we can reserve priority values for our first-party windowing systems (1-3 should cover everything we have now).
 
 # 3rd Party Plugins
-TBD
+We can also expose an interface `IAvaloniaModule` that is defined as follows:
+
+```csharp
+public interface IAvaloniaModule
+{
+    void Setup(string windowingSystem, string renderingSystem);
+}
+```
+
+Any implementations of `IAvaloniaModule` will be automatically loaded and have their `Setup` method called when `AppBuilder` sets up the application. The parameters passed in are the names of the initialized windowing and rendering systems, which can be used in the case that varying implementations are needed depending on the rendering or windowing systems.
