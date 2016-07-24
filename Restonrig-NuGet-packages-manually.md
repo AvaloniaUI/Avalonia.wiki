@@ -1,4 +1,4 @@
-To restore `Avalonia.sln` NuGet packages manually run the following commands in solution root directory.
+To restore `Avalonia.sln` NuGet packages manually run the following commands in the solution root directory.
 
 # Linux
 
