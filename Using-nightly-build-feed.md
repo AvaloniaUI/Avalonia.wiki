@@ -1,11 +1,19 @@
-1) Add `https://www.myget.org/F/avalonia-ci/api/v2` to your package sources
-![Package sources](http://i.imgur.com/R5c0HkP.png)
+# NuGet Package Sources
 
-2) Update your package using Perspex feed
-![Update](https://files.gitter.im/Perspex/Perspex/qkEW/blob)
+Add `https://www.myget.org/F/avalonia-ci/api/v2` to your package sources:
 
+![Package sources](http://i.imgur.com/PcjzW8G.png)
 
-If you experience some problems try to switch nuget to v2 feed - `http://www.nuget.org/api/v2/`
-![NuGet](http://i.imgur.com/2ZgCSev.png)
+# Update Installed Packages
 
-If you still can't update to nightly version try to uninstall Perspex package and install it again.
+Update your package using Avalonia feed:
+
+![Update](http://i.imgur.com/bhbAF99.png)
+
+# Troubleshooting
+
+If you experience some problems try to switch `NuGet` to v2 feed - `http://www.nuget.org/api/v2/`:
+
+![NuGet](http://i.imgur.com/vm6psGQ.png)
+
+If you still can't update to nightly version try to uninstall `Avalonia` package and install it again.
