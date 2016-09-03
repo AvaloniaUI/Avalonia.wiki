@@ -35,7 +35,7 @@ mono .nuget/nuget.exe restore Avalonia.mono.sln
 
 ## Build
 ```
-Open Avalonia.sln in MonoDevelop 5.10 or above.
+Open Avalonia.sln in MonoDevelop 5.10 or above and set "Configuration" to "Mono".
 Or: xbuild /p:Configuration=Release Avalonia.sln
 ```
 
@@ -55,6 +55,6 @@ mono .nuget/nuget.exe restore Avalonia.mono.sln
 
 ## Build
 ```
-Open Avalonia.sln in MonoDevelop 6.0 or above.
+Open Avalonia.sln in MonoDevelop 6.0 or above and set "Configuration" to "Mono".
 Or: xbuild /p:Configuration=Release Avalonia.sln
 ```
