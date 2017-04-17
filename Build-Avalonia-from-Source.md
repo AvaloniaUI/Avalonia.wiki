@@ -7,14 +7,37 @@ git submodule update --init --recursive
 ```
 
 ---
-# Windows
+# .NET Core (Windows, Linux and OSX)
 
-## Install Visual Studio 2015
-* [VS 2015](https://beta.visualstudio.com/downloads/)
+## Install .NET Core
+* [.NET Core - Windows - Visual Studio 2017](https://www.microsoft.com/net/core#windowsvs2017)
+* [.NET Core - Windows - Command Line](https://www.microsoft.com/net/core#windowscmd)
+* [.NET Core - Linux - Ubuntu](https://www.microsoft.com/net/core#linuxubuntu)
+* [.NET Core - macOS 10.11 or higher](https://www.microsoft.com/net/core#macos)
 
 ## Build
 ```
-Open Avalonia.sln in Visual Studios 2015 or above.
+cd samples/ControlCatalog.NetCore
+dotnet restore
+dotnet build
+```
+
+## Run
+```
+cd samples/ControlCatalog.NetCore
+dotnet restore
+dotnet run
+```
+
+---
+# Windows
+
+## Install Visual Studio 2017
+* [VS 2017](https://www.visualstudio.com/pl/downloads/)
+
+## Build
+```
+Open Avalonia.sln in Visual Studios 2017 or above.
 ```
 
 ---
