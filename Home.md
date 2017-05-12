@@ -5,6 +5,7 @@ You need Visual Studio 2017 with .NET Core SDK. Install our [extension](https://
 # Useful links
 - [Previewer issues](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
 - [Running on different platforms](https://github.com/AvaloniaUI/Avalonia/wiki/Platform-support)
+- [Open source projects that are using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/OSS-Projects-that-are-using-Avalonia)
 - [Using nightly NuGet feed](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
 - [Building from source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
 - [3rd-party controls](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
