@@ -8,7 +8,7 @@ Linux
 =====
 - You need Mono 5.0+ or .NET Core 1.1+
 - GTK3 has to be installed in the system or be available from `LD_LIBRARY_PATH`.
-- Skia backend (libSkiaSharp.so) is built against glibc 2.13. If your distro ships with older one or uses something else instead, you need to build your own one - https://github.com/mono/SkiaSharp . We provide a precompiled binary *only* for x64 arch, arm is planned.
+- Skia backend is built against glibc 2.13. If your distro ships with older one or uses something else instead, you need to build your own libSkiaSharp.so - https://github.com/mono/SkiaSharp . We provide a precompiled binary *only* for x64 arch, arm is planned.
 
 TL;DR: Use .NET Core and something mainstream like ubuntu and it will work just fine. On Debian/Ubuntu install `mono-complete` from `deb http://download.mono-project.com/repo/debian alpha-wheezy main` if you want to target full .NET
 
