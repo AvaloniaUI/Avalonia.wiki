@@ -29,6 +29,11 @@ Building for full .NET on Linux/OS X
 
 `export FrameworkPathOverride=/Library/Frameworks/Mono.framework/Versions/5.0.0/lib/mono/4.5/` before running `dotnet build`
 
+## iOS/Android
+
+Those are experimental, but you don't need anything specific. It should work with Xamarin tooling out of the box. 
+
+
 ## Debian/Ubuntu
 
 `export FrameworkPathOverride=/usr/lib/mono/4.5/` before running `dotnet build`
