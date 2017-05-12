@@ -10,4 +10,4 @@ You need Visual Studio 2017 with .NET Core SDK. Install our [extension](https://
 - [3rd-party controls](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
 
 
-[The Plan](https://github.com/Perspex/Perspex/wiki/The-Plan) (outdated)
+[Roadmap](https://github.com/Perspex/Perspex/wiki/The-Plan) (outdated)
