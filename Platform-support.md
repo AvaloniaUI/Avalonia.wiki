@@ -2,7 +2,7 @@ Windows
 =======
 
 - You need Win8+ or Win7 with [platform update](https://www.microsoft.com/en-us/download/details.aspx?id=36805) to use Direct2D backend (you won't be able to use previewer in VS without this one). 
-- Skia backend needs Microsoft Visual C++ 2015 Redistributable installed. If you want a self-contained deployment, you need to ship `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\<arch>\Microsoft.VC140.CRT\msvcp140.dll` and `..\vcruntime140.dll`, see more info [here](https://github.com/mono/SkiaSharp/issues/136).
+- Skia backend (you won't be able to run on .NET Core without this one) needs Microsoft Visual C++ 2015 Redistributable installed. If you want a self-contained deployment, you need to ship `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\redist\<arch>\Microsoft.VC140.CRT\msvcp140.dll` and `..\vcruntime140.dll`, see more info [here](https://github.com/mono/SkiaSharp/issues/136).
 
 Linux
 =====
