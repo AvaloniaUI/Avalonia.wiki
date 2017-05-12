@@ -1,9 +1,3 @@
-[Git-It-Gui](https://github.com/reignstudios/Git-It-GUI)
-========================
-Git GUI client designed to be simple with game studios in mind
-
-![gitit](https://github.com/reignstudios/Git-It-GUI/raw/master/ScreenShots/Changes.png?raw=true)
-
 [AvalonStudio](https://github.com/VitalElement/AvalonStudio)
 ========
 Cross platform IDE written in C#
@@ -16,6 +10,12 @@ Cross platform IDE written in C#
 
 A multi-platform data driven 2D diagram editor. 
 [![img](https://i.ytimg.com/vi/G0iIATBWAkw/maxresdefault.jpg)](https://www.youtube.com/watch?v=G0iIATBWAkw)
+
+[Git-It-Gui](https://github.com/reignstudios/Git-It-GUI)
+========================
+Git GUI client designed to be simple with game studios in mind
+
+![gitit](https://github.com/reignstudios/Git-It-GUI/raw/master/ScreenShots/Changes.png?raw=true)
 
 
 [Spiro.NET](https://github.com/wieslawsoltes/SpiroNet)
