@@ -7,6 +7,7 @@ Cross platform IDE written in C#
 
 [Core2D](https://github.com/wieslawsoltes/Core2D)
 ===========
+(also has WPF version)
 
 A multi-platform data driven 2D diagram editor. 
 [![img](https://i.ytimg.com/vi/G0iIATBWAkw/maxresdefault.jpg)](https://www.youtube.com/watch?v=G0iIATBWAkw)
@@ -21,6 +22,7 @@ Git GUI client designed to be simple with game studios in mind
 [Spiro.NET](https://github.com/wieslawsoltes/SpiroNet)
 ===========
 (also has WPF version)
+
 The .NET C# port of libspiro - conversion between spiro control points and bezier's 
 
 [![img](https://i.ytimg.com/vi/wZK9MPR_UeE/maxresdefault.jpg)](https://www.youtube.com/watch?v=wZK9MPR_UeE)
