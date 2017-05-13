@@ -1,6 +1,6 @@
 # Getting started
 
-You need Visual Studio 2017 with .NET Core SDK. Install our [extension](https://marketplace.visualstudio.com/items?itemName=SJKirk.AvaloniaforVisualStudio) and create a project from template. After build XAML previewer and completion should be operational. On Windows 7 you need to install [Platform Update](https://www.microsoft.com/en-us/download/details.aspx?id=36805)
+You need Visual Studio 2017 with .NET Core SDK. Install our [extension](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) and create a project from template. After build XAML previewer and completion should be operational. On Windows 7 you need to install [Platform Update](https://www.microsoft.com/en-us/download/details.aspx?id=36805)
 
 # Useful links
 - [Previewer issues](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
