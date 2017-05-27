@@ -1,4 +1,4 @@
-The idea is to split portable (core) and platform-specific (subsystem) code into separate 
+The idea is to split portable (core) and platform-specific (subsystem) code into separate assemblies/packages.
 
 ![diagram](https://i.imgur.com/IshsVKx.png)
 
