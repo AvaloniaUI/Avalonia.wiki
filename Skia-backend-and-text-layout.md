@@ -4,5 +4,6 @@ Our only option is to take HarfBuzz, get text shaping from there and implement t
 
 Useful links:
 
+http://www.manpagez.com/html/harfbuzz/harfbuzz-1.0.3/pt01.php
+
 http://mces.blogspot.ru/2009/11/pango-vs-harfbuzz.html
-http://www.manpagez.com/html/harfbuzz/harfbuzz-1.0.3/hello-harfbuzz.php
