@@ -17,6 +17,10 @@ OS X
 
 - You need Mono 5.0+ or .NET Core 1.1+
 - You need to install `gtk+3` from [brew](https://brew.sh/) (this dependency is planned to be removed later)
+```
+brew update
+brew install gtk+3
+```
 
 
 
