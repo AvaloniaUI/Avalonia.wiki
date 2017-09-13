@@ -7,3 +7,4 @@ On linux window resize is *async*. For now we have some workarounds for that, bu
 - OS X has application-modal and window-modal dialogs. We currently support only application modal ones
 - OS X has complex protocol for interacting with text input engine, we need to somehow support it. See https://developer.apple.com/reference/appkit/nstextinputcontext and
 https://developer.apple.com/library/content/documentation/TextFonts/Conceptual/CocoaTextArchitecture/TextEditing/TextEditing.html
+- OSX uses `Command` key (`Win` key on regular keyboards) for most of keyboard shortcuts like copy/paste. We have them hardcoded to use `Ctrl`.
