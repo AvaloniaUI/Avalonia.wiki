@@ -2,8 +2,12 @@ With Direct2D and Cairo backends we are using pre-existing native layout engines
 
 Our only option is to take HarfBuzz, get text shaping from there and implement text layout support on top of it.
 
+We also need to investigate if Static/Dynamic/BoringLayout classes from Android could be ported and used.
+
 Useful links:
 
 http://www.manpagez.com/html/harfbuzz/harfbuzz-1.0.3/pt01.php
 
 http://mces.blogspot.ru/2009/11/pango-vs-harfbuzz.html
+
+https://www.chromium.org/developers/design-documents/rendertext
