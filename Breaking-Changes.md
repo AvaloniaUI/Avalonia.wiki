@@ -1,0 +1,13 @@
+# 0.5.1 -> 0.6
+
+## `Static` and `Type` markup extensions
+
+They were replaced by standard `x:Static` and `x:Type`, add `xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"` to the root of your XAML file.
+
+## Mouse device
+
+`MouseDevice` is no longer available from the global context, you need to obtain one from `TopLevel` (`Window`, `Popup`, etc). Call `GetVisualRoot()` in your control and cast it to `IInputRoot`.
+
+```csharp
+var pos = (_control.GetVisualRoot() as IInputRoot)?.MouseDevice?.Position ?? default(Point);
+```
