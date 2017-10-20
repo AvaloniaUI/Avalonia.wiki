@@ -1,5 +1,10 @@
 # 0.5.1 -> 0.6
 
+## `DataContextChanging` and `DataContextChanged`
+
+They were replaced by `OnDataContextBeginUpdate` and `OnDataContextEndUpdate`
+
+
 ## `Static` and `Type` markup extensions
 
 They were replaced by standard `x:Static` and `x:Type`, add `xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"` to the root of your XAML file.
