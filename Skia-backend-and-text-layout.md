@@ -11,3 +11,7 @@ http://www.manpagez.com/html/harfbuzz/harfbuzz-1.0.3/pt01.php
 http://mces.blogspot.ru/2009/11/pango-vs-harfbuzz.html
 
 https://www.chromium.org/developers/design-documents/rendertext
+
+2K line monsters from Moonlight that don't seem to use pango
+https://github.com/mono/moon/blob/master/src/textlayout.cpp
+https://github.com/mono/moon/blob/master/src/richtextlayout.cpp
