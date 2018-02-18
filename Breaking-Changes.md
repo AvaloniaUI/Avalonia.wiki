@@ -1,5 +1,24 @@
 # 0.5.1 -> 0.6
 
+## `BuildAvaloniaApp` and previewer.
+
+You now need `BuildAvaloniaApp` static method in the class with your entry point (typically in `Program.cs` or `App.xaml.cs`) which should be called from `Main`:
+
+```csharp
+        static void Main(string[] args)
+        {
+            BuildAvaloniaApp().Start<MainWindow>();
+        }
+
+        public static AppBuilder BuildAvaloniaApp()
+            => AppBuilder.Configure<App>()
+                .UsePlatformDetect()
+.LogToDebug();
+
+```
+
+Previewer *won't* be able to work without it.
+
 ## `DataContextChanging` and `DataContextChanged`
 
 They were replaced by `OnDataContextBeginUpdate` and `OnDataContextEndUpdate`
