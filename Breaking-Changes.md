@@ -1,3 +1,12 @@
+# 0.6 -> 0.7
+
+## TemplateBinding
+
+- Existing `TemplateBindings` which specify `Path=` will stop working, as the `Path` property was removed and replaced with `Property`. Simply remove the `Path=` qualifier or change it to `Property=` if the path was a simple property
+- Existing `TemplateBindings` which don't bind to a simple property on the templated parent will need to be changed to regular `Binding`s with `RelativeSourceMode.TemplatedParent`
+
+See https://github.com/AvaloniaUI/Avalonia/pull/1695
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
