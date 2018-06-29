@@ -7,6 +7,10 @@
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1695
 
+## Window.OpenWindows
+
+Was moved to `Application.Windows`: https://github.com/AvaloniaUI/Avalonia/pull/1662
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
