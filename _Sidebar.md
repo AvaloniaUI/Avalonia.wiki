@@ -13,7 +13,7 @@
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
   * [Cake build script](https://github.com/AvaloniaUI/Avalonia/wiki/Using-Cake-build-script)
   * [Hide console window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
-  * [Remotely debugging AvaloniaUI](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
+  * [Remotely debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
   * [Wayland limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
 * Architecture
