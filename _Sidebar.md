@@ -19,12 +19,10 @@
   * [Overview](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
   * [Mobile windowing](https://github.com/AvaloniaUI/Avalonia/wiki/Mobile-windowing-rendering-architecture)
   * [Extensibility](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Extensibility)
-  * [Skia backend](https://github.com/AvaloniaUI/Avalonia/wiki/Skia-backend-and-text-layout)
 * Discussion
   * [XAML questions](https://github.com/AvaloniaUI/Avalonia/wiki/XAML-related-questions)
   * [Wayland limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
+  * [Skia backend](https://github.com/AvaloniaUI/Avalonia/wiki/Skia-backend-and-text-layout)
   * [Composition Engine](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Composition-Engine-Discussion-Research)
   * [Complaints List](https://github.com/AvaloniaUI/Avalonia/wiki/kekekeks's-complaints-list)
   * [Suggested Names](https://github.com/AvaloniaUI/Avalonia/wiki/Suggested-Names)
-
-
