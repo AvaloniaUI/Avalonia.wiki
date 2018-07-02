@@ -1,7 +1,7 @@
 * [Home](https://github.com/AvaloniaUI/Avalonia/wiki)
 * General
   * [Platform support](https://github.com/AvaloniaUI/Avalonia/wiki/Platform-support)
-  * [The Plan](https://github.com/AvaloniaUI/Avalonia/wiki/The-Plan)
+  * [Roadmap](https://github.com/AvaloniaUI/Avalonia/wiki/The-Plan)
   * [Controls](https://github.com/AvaloniaUI/Avalonia/wiki/Controls)
   * [Control Gallery](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
   * [Projects using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/OSS-Projects-that-are-using-Avalonia)
