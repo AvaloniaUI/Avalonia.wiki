@@ -15,7 +15,6 @@
   * [Hide console window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
   * [Remotely debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
-  * [Wayland limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
 * Architecture
   * [Overview](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
   * [Mobile windowing](https://github.com/AvaloniaUI/Avalonia/wiki/Mobile-windowing-rendering-architecture)
@@ -23,6 +22,7 @@
   * [Skia backend](https://github.com/AvaloniaUI/Avalonia/wiki/Skia-backend-and-text-layout)
 * Discussion
   * [XAML questions](https://github.com/AvaloniaUI/Avalonia/wiki/XAML-related-questions)
+  * [Wayland limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
   * [Composition Engine](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Composition-Engine-Discussion-Research)
   * [Complaints List](https://github.com/AvaloniaUI/Avalonia/wiki/kekekeks's-complaints-list)
   * [Suggested Names](https://github.com/AvaloniaUI/Avalonia/wiki/Suggested-Names)
