@@ -60,7 +60,7 @@
  - [ ] Touch support
  - [ ] `UniformGrid`
 
-## Release Candidate
+## 0.9.0
  - [ ] Optimize layout
  - [ ] Optimize rendering
 
