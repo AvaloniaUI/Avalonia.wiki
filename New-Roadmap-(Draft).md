@@ -48,7 +48,7 @@
  - [x] Embedded Fonts
  - [ ] Font and Glyph API
  - [ ] TextBlock Inlines
- - [ ] `ListView`, `GridView` and `TreeView`
+ - [ ] `ListView`& `GridView`
 
 ## 0.8.0
  - [ ] RoutedCommands
