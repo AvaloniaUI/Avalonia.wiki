@@ -1,5 +1,3 @@
-# Project Roadmap
- 
 ## Alpha 1
  - [x] Get things up and running
  
