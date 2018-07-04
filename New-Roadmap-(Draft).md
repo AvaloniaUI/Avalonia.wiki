@@ -38,7 +38,7 @@
  
  - [x] Project Icon
  - [x] Virtualizing list controls
- - [x] DPI awareness (done barring [#445](../issues/445))
+ - [x] DPI awareness 
  
 ## 0.7.0
  - [x] XAML Animations
