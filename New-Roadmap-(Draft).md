@@ -42,7 +42,7 @@
  - [x] Virtualizing list controls
  - [x] DPI awareness (done barring [#445](../issues/445))
  
-# 0.7.0
+## 0.7.0
  - [x] Animations system
  - [x] `DataGrid`
  - [x] Embedded Fonts
