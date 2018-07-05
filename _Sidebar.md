@@ -1,6 +1,5 @@
 * [Home](https://github.com/AvaloniaUI/Avalonia/wiki)
 * General
-  * [Platform Support](https://github.com/AvaloniaUI/Avalonia/wiki/Platform-support)
   * [Runtime Requirements](https://github.com/AvaloniaUI/Avalonia/wiki/Runtime-Requirements)
   * [Roadmap](https://github.com/AvaloniaUI/Avalonia/wiki/The-Plan)
   * [Controls](https://github.com/AvaloniaUI/Avalonia/wiki/Controls)
