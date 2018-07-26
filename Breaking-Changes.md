@@ -7,6 +7,11 @@
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1695
 
+## StackPanel
+- The Gap property has been renamed to Spacing to be consistent with UWP and other XAML frameworks.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/1786
+
 ## Window.OpenWindows
 
 Was moved to `Application.Windows`: https://github.com/AvaloniaUI/Avalonia/pull/1662
