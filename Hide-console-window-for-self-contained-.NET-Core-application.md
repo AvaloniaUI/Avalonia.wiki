@@ -1,6 +1,6 @@
 # Patching executable
 
-To make patching work you first need to publish your .NET Core application using `dotnet publish` command. The application need to be published as self contained.
+To make patching work you first need to publish your .NET Core application using `dotnet publish` command. The application needs to be published as self contained.
 
 ## Using NSubsys
 
