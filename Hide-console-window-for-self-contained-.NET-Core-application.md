@@ -2,9 +2,9 @@
 
 To make patching work you first need to publish your .NET Core application using `dotnet publish` command. The application needs to be published as self contained.
 
-* https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish
-* https://docs.microsoft.com/en-us/dotnet/core/deploying/index
-* https://docs.microsoft.com/en-us/dotnet/core/deploying/index#self-contained-deployments-scd
+* [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish)
+* [.NET Core application deployment](https://docs.microsoft.com/en-us/dotnet/core/deploying/index)
+* [Self-contained deployments (SCD)](https://docs.microsoft.com/en-us/dotnet/core/deploying/index#self-contained-deployments-scd)
 
 ## Using NSubsys
 
@@ -14,8 +14,8 @@ By installing the `NSubsys` NuGet package. The patching is done during applicati
 Install-Package NSubsys
 ```
 
-* https://www.nuget.org/packages/NSubsys
-* https://github.com/jmacato/NSubsys
+* [NSubsys](https://www.nuget.org/packages/NSubsys)
+* [NSubsys @ GitHub](https://github.com/jmacato/NSubsys)
 
 ## Using EDITBIN
 
