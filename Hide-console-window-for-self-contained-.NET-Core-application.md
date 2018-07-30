@@ -16,6 +16,8 @@ Install-Package NSubsys
 
 ## Using EDITBIN
 
+By running the `editbin.exe` command-line tool. The patching is done after application is published.
+
 ```
 editbin.exe /subsystem:windows yourapp.exe
 ```
