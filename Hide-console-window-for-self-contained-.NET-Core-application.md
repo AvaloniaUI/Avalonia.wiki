@@ -1,18 +1,36 @@
 # Patching executable
 
+To make patching work you first need to publish your .NET Core application using `dotnet publish` command.
+
+## Using NSubsys
+
+By installing the `NSubsys` NuGet package. The patching is done during application publish.
+
+```
+Install-Package NSubsys
+```
+
+* https://www.nuget.org/packages/NSubsys
+* https://github.com/jmacato/NSubsys
+
+## Using EDITBIN
+
 ```
 editbin.exe /subsystem:windows yourapp.exe
 ```
 
-# Command-line help
+### Command-line help
 
 [EDITBIN Reference](https://docs.microsoft.com/en-us/cpp/build/reference/editbin-reference)
 
-# VS2017 Community editbin paths
+### VS2017 Community editbin paths
 
 ```
-C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\bin\HostX64\x64
-C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\bin\HostX64\x86
-C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\bin\HostX86\x64
-C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.10.25017\bin\HostX86\x86
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.14.26428\bin\HostX64\x64
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.14.26428\bin\HostX64\x86
 ```
+```
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.14.26428\bin\HostX86\x64
+C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.14.26428\bin\HostX86\x86
+```
+Note: The path may change after Visual Studio updates.
