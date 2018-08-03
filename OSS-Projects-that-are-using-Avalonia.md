@@ -26,3 +26,10 @@ Git GUI client designed to be simple with game studios in mind
 The .NET C# port of libspiro - conversion between spiro control points and bezier's  ([video](https://www.youtube.com/watch?v=wZK9MPR_UeE))
 
 [![img](https://i.ytimg.com/vi/wZK9MPR_UeE/maxresdefault.jpg)](https://www.youtube.com/watch?v=wZK9MPR_UeE)
+
+[AvaloniaILSpy](https://github.com/jeffreye/AvaloniaILSpy)
+===========
+
+The Avalonia port of ILSpy
+
+![AvaloniaILSpy](https://github.com/jeffreye/AvaloniaILSpy/raw/master/preview.png)
