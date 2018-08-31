@@ -33,3 +33,10 @@ The .NET C# port of libspiro - conversion between spiro control points and bezie
 The Avalonia port of ILSpy
 
 ![AvaloniaILSpy](https://github.com/jeffreye/AvaloniaILSpy/raw/master/preview.png)
+
+
+[Wasabi Wallet](https://github.com/zkSNACKs/WalletWasabi)
+========
+Cross platform, privacy focused Bitcoin wallet.
+
+![image](https://i.imgur.com/qur36pu.png)
