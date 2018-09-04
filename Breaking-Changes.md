@@ -16,6 +16,13 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1786
 
 Was moved to `Application.Windows`: https://github.com/AvaloniaUI/Avalonia/pull/1662
 
+## Spelling Fixes
+
+The `DataValidatiorBase` base class has been renamed to `DataValidationBase`.
+Numerous XML Documentation comments has been fixed semantically by the following PR's:
+1. https://github.com/AvaloniaUI/Avalonia/pull/1851
+2. https://github.com/AvaloniaUI/Avalonia/pull/1858
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
