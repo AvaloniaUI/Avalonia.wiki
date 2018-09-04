@@ -17,8 +17,10 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1786
 Was moved to `Application.Windows`: https://github.com/AvaloniaUI/Avalonia/pull/1662
 
 ## Avalonia.Base
-- The `DataValidatiorBase` base class has been renamed to `DataValidationBase`. 
+- The `DataValidatiorBase` base class has been renamed to `DataValidationBase`.
 
+## Avalonia.Android 
+- The 'AndroidKeyboardEventsHelper<TView>.ActivateAutoShowKeybord' method has been renamed to 'AndroidKeyboardEventsHelper<TView>.ActivateAutoShowKeyboard'.
 See https://github.com/AvaloniaUI/Avalonia/pull/1858
 
 # 0.5.1 -> 0.6
