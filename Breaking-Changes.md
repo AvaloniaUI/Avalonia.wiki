@@ -24,6 +24,9 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1858
 ## Avalonia.Android 
 - The `AndroidKeyboardEventsHelper<TView>.ActivateAutoShowKeybord` method has been renamed to `AndroidKeyboardEventsHelper<TView>.ActivateAutoShowKeyboard`.
 
+## Avalonia.iOS
+- The `KeyboardEventsHelper<TView>.ActivateAutoShowKeybord` method has been renamed to `KeyboardEventsHelper<TView>.ActivateAutoShowKeyboard`.
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
