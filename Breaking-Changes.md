@@ -12,6 +12,11 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1695
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1786
 
+## SelectingItemsControl
+- BugFix: For the replace operation in the `SelectedItems` collection, `AddedItems` and `RemovedItems` members of the `SelectionChangedEventArgs` class had their contents switched.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/1913
+
 ## Window.OpenWindows
 
 Was moved to `Application.Windows`: https://github.com/AvaloniaUI/Avalonia/pull/1662
