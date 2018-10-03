@@ -36,6 +36,12 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1859
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1859
 
+## Avalonia.Gtk3
+
+- The `UseGtk3` method parameters changed to `Gtk3PlatformOptions`.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/1935
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
