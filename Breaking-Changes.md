@@ -1,4 +1,6 @@
 # 0.6 -> 0.7
+## Reactive UI
+- Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
 
 ## TemplateBinding
 
