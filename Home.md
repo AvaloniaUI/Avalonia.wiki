@@ -9,7 +9,7 @@ On Windows 7 you need to install [Platform Update](https://www.microsoft.com/en-
 # Useful links
 - [Previewer issues](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
 - [Runtime Requirements](https://github.com/AvaloniaUI/Avalonia/wiki/Runtime-Requirements)
-- [Open source projects that are using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/OSS-Projects-that-are-using-Avalonia)
+- [Projects that are using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
 - [Using nightly NuGet feed](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
 - [Building from source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
 - [3rd-party controls](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
