@@ -46,8 +46,22 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1935
 
 ## Themes
 
-- Renamed theme resource from `ThemeControlHighlightLowColor` to `ThemeControlHighlightLightColor`.
-- Renamed theme resource from `ThemeControlHighlightLowBrush` to `ThemeControlHighlightLightBrush`.
+- Renamed theme resource from `ThemeBorderLightColor` to `ThemeBorderLowColor`.
+- Renamed theme resource from `ThemeControlLightColor` to `ThemeControlLowColor`.
+- Renamed theme resource from `ThemeForegroundLightColor` to `ThemeForegroundLowColor`.
+- Renamed theme resource from `ErrorLightColor	` to `ErrorLowColor`.
+- Renamed theme resource from `ThemeBorderLightBrush` to `ThemeBorderLowBrush`.
+- Renamed theme resource from `ThemeControlLightBrush` to `ThemeControlLowBrush`.
+- Renamed theme resource from `ThemeForegroundLightBrush` to `ThemeForegroundLowBrush`.
+- Renamed theme resource from `ErrorLightBrush	` to `ErrorLowBrush`.
+- Renamed theme resource from `ThemeBorderDarkColor` to `ThemeBorderHighColor`.
+- Renamed theme resource from `ThemeControlDarkColor` to `ThemeControlHighkColor`.
+- Renamed theme resource from `ThemeControlHighlightDarkColor` to `ThemeControlHighlightHighColor`.
+- Renamed theme resource from `ThemeBorderDarkBrush` to `ThemeBorderHighBrush`.
+- Renamed theme resource from `ThemeControlDarkBrush` to `ThemeControlHighBrush`.
+- Renamed theme resource from `ThemeControlHighlightDarkBrush` to `ThemeControlHighlightHighBrush`.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/2023
 
 # 0.5.1 -> 0.6
 
