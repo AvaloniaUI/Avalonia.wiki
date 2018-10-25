@@ -44,6 +44,11 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1859
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1935
 
+## Themes
+
+- Renamed theme resource from `ThemeControlHighlightLowColor` to `ThemeControlHighlightLightColor`.
+- Renamed theme resource from `ThemeControlHighlightLowBrush` to `ThemeControlHighlightLightBrush`.
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
