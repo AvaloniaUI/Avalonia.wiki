@@ -63,6 +63,12 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1935
 
 See https://github.com/AvaloniaUI/Avalonia/pull/2023
 
+## `IBitmap`
+
+Changed both `PixelHeight` and `PixelWidth` into a `PixelSize` struct.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/1889
+
 # 0.5.1 -> 0.6
 
 ## `BuildAvaloniaApp` and previewer.
