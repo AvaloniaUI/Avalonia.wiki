@@ -67,6 +67,10 @@ See https://github.com/AvaloniaUI/Avalonia/pull/2023
 
 Changed both `PixelHeight` and `PixelWidth` into a `PixelSize` struct.
 
+
+## WriteableBitmap
+The constructor now requires the size to be provided using PixelSize and also a DPI. Use 96 as a default.
+
 See https://github.com/AvaloniaUI/Avalonia/pull/1889
 
 # 0.5.1 -> 0.6
