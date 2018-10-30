@@ -44,6 +44,12 @@ See https://github.com/AvaloniaUI/Avalonia/pull/1859
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1935
 
+## Avalonia.MonoMac
+
+We have removed `Avalonia.MonoMac` backend, please use `Avalonia.Native` instead.
+
+https://github.com/AvaloniaUI/Avalonia/pull/1992/files
+
 ## Themes
 
 - Renamed theme resource from `ThemeBorderLightColor` to `ThemeBorderLowColor`.
