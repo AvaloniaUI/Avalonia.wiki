@@ -6,7 +6,7 @@ Windows
 
 Linux
 =====
-- You need Mono 5.0+ or .NET Core 1.1+
+- You need Mono 5.0+ or .NET Core 2.0+
 - GTK3 has to be installed in the system or be available from `LD_LIBRARY_PATH`.
 - Skia backend is built against glibc 2.13. If your distro ships with older one or uses something else instead, you need to build your own libSkiaSharp.so - https://github.com/mono/SkiaSharp . We provide a precompiled binary *only* for x64 arch, arm is planned.
 
@@ -15,12 +15,7 @@ TL;DR: Use .NET Core and something mainstream like ubuntu and it will work just 
 OS X
 ====
 
-- You need Mono 5.0+ or .NET Core 1.1+
-- You need to install `gtk+3` from [brew](https://brew.sh/) (this dependency is planned to be removed later)
-```
-brew update
-brew install gtk+3
-```
+- You need Mono 5.0+ or .NET Core 2.0+
 
 
 
