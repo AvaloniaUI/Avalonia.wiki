@@ -44,6 +44,6 @@ Cross platform, privacy focused Bitcoin wallet.
 
 [Egram](https://github.com/egramtel/egram.tel)
 ========
-Cross-platform Telegram client.
+Cross-platform chat (Telegram client).
 
 ![egram.tel](https://raw.githubusercontent.com/egramtel/egram.tel/master/screenshot.png)
