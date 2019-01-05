@@ -40,3 +40,10 @@ The Avalonia port of ILSpy
 Cross platform, privacy focused Bitcoin wallet.
 
 ![image](https://i.imgur.com/qur36pu.png)
+
+
+[Egram](https://github.com/egramtel/egram.tel)
+========
+Cross-platform Telegram client.
+
+![egram.tel](https://raw.githubusercontent.com/egramtel/egram.tel/master/screenshot.png)
