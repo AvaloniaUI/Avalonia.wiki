@@ -36,12 +36,12 @@
 - Simple expression support in bindings (at least “!” negation) **(done)**
 
 ## Beta 1
-- An ICON
-- Font infrastructure. FontFamily, Font, GlyphTypeface, etc
+- An ICON **(done)**
+- Font infrastructure. FontFamily, Font, GlyphTypeface, etc **(done)**
 - TextBlock that can accept formatting (with markup?)
-- Missing controls (UniformGrid, Slider etc)
+- Missing controls  **(done)**
 - ListView with columns and stuff (should probably be merged with DataGrid, possibly support integrated TreeView?)
-- Virtualizing list controls
+- Virtualizing list controls **(done)**
 - DPI awareness **(done barring #445)**
 - Animated GIF support
 - Touch support (gestures etc)
@@ -54,7 +54,7 @@
 ## Beta 3
 - Platform-dependant default themes for native look&feel.
 - Custom mouse cursors
-- Proper animation system (based on e.g. https://w3c.github.io/web-animations/)
+- Proper animation system (based on e.g. https://w3c.github.io/web-animations/) **(done)**
 
 ## RC
 - Optimize layout
@@ -65,7 +65,7 @@
 ## Stuff we might want but not need to release 1.0 (Read: up for grabs)
 
 - Ribbon
-- DataGrid
+- DataGrid (see https://github.com/AvaloniaUI/DataGrid/)
 
 
 ## Stuff we aren't sure we need
