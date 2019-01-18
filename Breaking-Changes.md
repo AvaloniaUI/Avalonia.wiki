@@ -1,3 +1,17 @@
+# 0.7 -> 0.8
+
+The following members now use `PixelPosition`/`PixelRect`:
+
+- `IWindowBaseImpl.Position`
+- `IWindowBaseImpl.PositionChanged`
+- `ITopLevelImpl.PointToClient`
+- `ITopLevelImpl.PointToScreen`
+- `IMouseDevice.Position`
+- `Screen.Bounds`
+- `Screen.WorkingArea`
+
+You can use one of the `From*` static methods and `To*` instance methods on these structs with a scaling factor to convert between `Position` and `Rect`.
+
 # 0.6 -> 0.7
 ## Reactive UI
 - Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
