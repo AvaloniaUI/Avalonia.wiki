@@ -1,5 +1,7 @@
 # 0.7 -> 0.8
 
+## Screen Co-ordinates
+
 The following members now use `PixelPosition`/`PixelRect`:
 
 - `IWindowBaseImpl.Position`
