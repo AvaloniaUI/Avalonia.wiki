@@ -1,6 +1,6 @@
 # 0.7 -> 0.8
 
-## Screen Co-ordinates
+## Screen Coordinates
 
 The following members now use `PixelPosition`/`PixelRect`:
 
