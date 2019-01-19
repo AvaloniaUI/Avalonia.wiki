@@ -14,12 +14,16 @@ The following members now use `PixelPosition`/`PixelRect`:
 
 You can use one of the `From*` static methods and `To*` instance methods on these structs with a scaling factor to convert between `Position` and `Rect`.
 
+See https://github.com/AvaloniaUI/Avalonia/pull/2250
+
 ## StringConverters
 
 The `StringConverter` methods have been renamed to add an `Is` prefix:
 
 - `StringConverters.NullOrEmpty` becomes `StringConverters.IsNullOrEmpty`
 - `StringConverters.NotNullOrEmpty` becomes `StringConverters.IsNotNullOrEmpty`
+
+See https://github.com/AvaloniaUI/Avalonia/pull/2253
 
 # 0.6 -> 0.7
 ## Reactive UI
