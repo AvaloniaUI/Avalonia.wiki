@@ -14,6 +14,13 @@ The following members now use `PixelPosition`/`PixelRect`:
 
 You can use one of the `From*` static methods and `To*` instance methods on these structs with a scaling factor to convert between `Position` and `Rect`.
 
+## StringConverters
+
+The `StringConverter` methods have been renamed to add an `Is` prefix:
+
+- `StringConverters.NullOrEmpty` becomes `StringConverters.IsNullOrEmpty`
+- `StringConverters.NotNullOrEmpty` becomes `StringConverters.IsNotNullOrEmpty`
+
 # 0.6 -> 0.7
 ## Reactive UI
 - Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
