@@ -12,6 +12,6 @@ Monitors: 1
 
 Example:
 ```
-AVALONIA_SCREEN_SCALE_FACTORS=eDP-1=2;HDMI-1=1;DP-1=1.5`
+AVALONIA_SCREEN_SCALE_FACTORS=eDP-1=2;HDMI-1=1;DP-1=1.5
 ```
 this will set eDP-1 to 192 DPI, HDMI-1 to 96 DPI and DP-1 to 144 DPI.
