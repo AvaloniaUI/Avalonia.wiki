@@ -38,18 +38,19 @@ mkdir -p /opt/dotnet && sudo tar zxf dotnet.tar.gz -C /opt/dotnet
 ln -s /opt/dotnet/dotnet /usr/local/bin
 ```
 
-> Note: Take care of line endings of the script. It should use LF instead of CR LF. Save the script as .sh file and run it on the Raspberry pi with bash filename.sh
+> Note: Take care of line endings of the script. It should use `LF` instead of `CR LF`. Save the script as `.sh` file and run it on the `Raspberry Pi` with bash `filename.sh`.
 
 ## Step 3
 
-To run an Avlonia application on Raspberry Pi you need to use this nuGet package:
+* To run an `Avalonia` application on `Raspberry Pi` you need to use this nuGet package:
+```
 https://www.nuget.org/packages/Avalonia.Skia.Linux.Natives/1.68.0.2
-
+```
 It includes the `libSkiaSharp.so`.
 
-Now publish the app with the following command:
+* Now publish the app with the following command:
 ```
 dotnet publish -r linux-arm -f netcoreapp2.0
 ```
 
-Copy publish directory to the Raspberry Pi and run it with dotnet publish/ApplicationName.dll.
+* Copy publish directory to the Raspberry Pi and run it with dotnet publish/ApplicationName.dll.
