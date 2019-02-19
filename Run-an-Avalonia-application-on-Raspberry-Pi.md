@@ -53,4 +53,4 @@ It includes the `libSkiaSharp.so`.
 dotnet publish -r linux-arm -f netcoreapp2.0
 ```
 
-* Copy publish directory to the Raspberry Pi and run it with dotnet publish/ApplicationName.dll.
+* Copy publish directory to the `Raspberry Pi` and run it with `dotnet publish/ApplicationName.dll`.
