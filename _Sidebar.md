@@ -8,6 +8,7 @@
   * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
 * Help
   * [Visual Studio Previewer](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
+  * [Raspberry Pi](https://github.com/AvaloniaUI/Avalonia/wiki/Run-an-Avalonia-application-on-Raspberry-Pi)
 * Development
   * [Build From Source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
