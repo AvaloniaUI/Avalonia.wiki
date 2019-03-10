@@ -25,6 +25,12 @@ The `StringConverter` methods have been renamed to add an `Is` prefix:
 
 See https://github.com/AvaloniaUI/Avalonia/pull/2253
 
+## TreeContainerIndex in TreeView
+
+The `TreeContainerIndex.Items` property have been renamed to `Containers`.
+
+See https://github.com/AvaloniaUI/Avalonia/pull/2356
+
 # 0.6 -> 0.7
 ## Reactive UI
 - Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
