@@ -1,5 +1,9 @@
 # 0.7 -> 0.8
 
+## FormattedText
+
+`FormattedText.Measure` has become `FormattedText.Bounds`.
+
 ## Screen Coordinates
 
 The following members now use `PixelPosition`/`PixelRect`:
