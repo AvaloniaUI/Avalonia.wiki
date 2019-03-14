@@ -4,6 +4,8 @@
 
 `FormattedText.Measure` has become `FormattedText.Bounds`.
 
+See https://github.com/AvaloniaUI/Avalonia/pull/2344
+
 ## Screen Coordinates
 
 The following members now use `PixelPosition`/`PixelRect`:
