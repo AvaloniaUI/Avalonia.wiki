@@ -37,6 +37,40 @@ The `TreeContainerIndex.Items` property have been renamed to `Containers`.
 
 See https://github.com/AvaloniaUI/Avalonia/pull/2356
 
+## Refactored platform options
+
+Before:
+
+```csharp
+public static AppBuilder BuildAvaloniaApp()
+{
+    var builder = AppBuilder.Configure<App>();
+    if(RuntimeInformation.IsOSPlatform(OSPlatform.Linux))
+         builder.UseX11(new X11PlatformOptions() {UseGpu = false});
+    else if(RuntimeInformation.IsOSPlatform(OSPlatform.OSX))
+         builder.UseAvaloniaNative(anopts => 
+         {
+              anopts.UseGpu = false;
+              anopts.MacOptions.ShowInDock = 0;
+         });
+    else if(RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
+          builder.UseWin32(false, true);
+    return builder;
+}
+```
+
+After:
+```csharp
+public static AppBuilder BuildAvaloniaApp() => AppBuilder.Configure<App>()
+     .UsePlatformDetect()
+     .With(new X11PlatformOptions { UseGpu = false })
+     .With(new AvaloniaNativePlatformOptions { UseGpu = false })
+     .With(new MacOSPlatformOptions { ShowInDock = false })
+     .With(new Win32PlatformOptions { UseDeferredRendering = false });
+```
+
+See https://github.com/AvaloniaUI/Avalonia/pull/2368
+
 # 0.6 -> 0.7
 ## Reactive UI
 - Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
