@@ -2,7 +2,7 @@ This page contains controls people have created on Avalonia.
 
 | AvalonStudio.TerminalEmulator| 
 |-------------|
-| <img src="" width="600" />    |
+| <img src="https://user-images.githubusercontent.com/4672627/55180052-ae184280-5180-11e9-93fa-baf59d2e677e.gif" width="600" />    |
 | A cross platform web-browser control based on CEF.|
 | https://www.nuget.org/packages/VitalElement.CefGlue.Core |
 | https://github.com/VitalElement/CefGlue.Core | 
