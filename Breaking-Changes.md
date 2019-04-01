@@ -1,5 +1,9 @@
 # 0.7 -> 0.8
 
+## DropDown
+
+`DropDown` has been renamed to `ComboBox`. `DropDown` is still available for now but deprecated and will be removed in a future release.
+
 ## FormattedText
 
 `FormattedText.Measure` has become `FormattedText.Bounds`.
