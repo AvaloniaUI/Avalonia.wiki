@@ -2,7 +2,7 @@
 
 ## DropDown
 
-`DropDown` has been renamed to `ComboBox`. `DropDown` is still available for now but deprecated and will be removed in a future release.
+`DropDown` has been renamed to `ComboBox`. A shim for `DropDown` is still available for now but deprecated and will be removed in a future release.
 
 ## FormattedText
 
