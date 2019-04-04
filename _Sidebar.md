@@ -6,7 +6,6 @@
   * [Controls](https://github.com/AvaloniaUI/Avalonia/wiki/Controls)
   * [Control Gallery](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
-  * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
 * Help
   * [Visual Studio Previewer](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
   * [Raspberry Pi](https://github.com/AvaloniaUI/Avalonia/wiki/Run-an-Avalonia-application-on-Raspberry-Pi)
