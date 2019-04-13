@@ -40,3 +40,7 @@ C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.1
 C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.14.26428\bin\HostX86\x86
 ```
 Note: The path may change after Visual Studio updates.
+
+## Using NetCore 3.0
+
+Simply set ``<OutputType>WinExe</OutputType>`` in csproj
