@@ -24,6 +24,6 @@ This page contains controls people have created on Avalonia.
 | Dock | 
 |-------------|
 | <img src="https://github.com/wieslawsoltes/AvaloniaDockApplication/blob/master/images/AvaloniaDockApplication.png?raw=true" width="600" />    |
-| Dock is a docking layout system for Avalonia.|
+| A docking layout system for Avalonia.|
 | https://www.nuget.org/packages/Dock.Avalonia |
 | https://github.com/wieslawsoltes/Dock | 
