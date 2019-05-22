@@ -1,3 +1,11 @@
+# 0.8 -> Nightly
+
+## XAML
+- x:Class is now mandatory for XAML files with codebehind (windows, user controls, `App.cs`, etc)
+- Class constructors and codebehind event handlers must be public
+- `<Style>` without selector is no longer valid
+- Style selectors without type information (e. g. `<Style Selector=".myclass">`) are no longer valid, specify the target type using either `Control.myclass` or `:is(Control).myclass`
+
 # 0.7 -> 0.8
 
 ## DropDown
