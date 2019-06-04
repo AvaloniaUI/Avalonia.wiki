@@ -31,6 +31,13 @@ This page contains controls people have created on Avalonia.
 | ColorPicker | 
 |-------------|
 | <img src="https://github.com/wieslawsoltes/ThemeEditor/blob/master/images/ColorPicker.png?raw=true" width="600" />    |
-| An avalonia color picker control.|
+| An avalonia color picker control. |
 | https://www.nuget.org/packages/ThemeEditor.Controls.ColorPicker |
 | https://github.com/wieslawsoltes/ThemeEditor | 
+
+| PanAndZoom | 
+|-------------|
+| <img src="https://github.com/wieslawsoltes/PanAndZoom/blob/master/images/PanAndZoom.png?raw=true" width="600" />    |
+| Easily add pan and zoom functionality to your Avalonia apps using PanAndZoom control. |
+| https://www.nuget.org/packages/Avalonia.Controls.PanAndZoom |
+| https://github.com/wieslawsoltes/PanAndZoom | 
