@@ -27,3 +27,10 @@ This page contains controls people have created on Avalonia.
 | A docking layout system for Avalonia.|
 | https://www.nuget.org/packages/Dock.Avalonia |
 | https://github.com/wieslawsoltes/Dock | 
+
+| ColorPicker | 
+|-------------|
+| <img src="https://github.com/wieslawsoltes/ThemeEditor/blob/master/images/ColorPicker.png?raw=true" width="600" />    |
+| An avalonia color picker control.|
+| https://www.nuget.org/packages/ThemeEditor.Controls.ColorPicker |
+| https://github.com/wieslawsoltes/ThemeEditor | 
