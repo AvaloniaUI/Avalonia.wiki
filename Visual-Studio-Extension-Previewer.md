@@ -9,6 +9,6 @@ It tends to fail from time to time, so "Fix me" button is your friend. Also rebu
 
 You need [this](https://www.microsoft.com/en-us/download/details.aspx?id=36805)
 
-## Previewer does not work for .NET Core app
+## Previewer does not work for .NET Framework
 
-Previewer can currently run *only* on Desktop .NET Framework. That's the main reason why `net461` is included to `TargetFrameworks` list in our .NET Core app template. That's it, for now you have to use multitargeting (hint: you can have everything targeting `netstandard`, it's only final executable that needs to target .NET 4.6+.
+The previewer currently works *only* .NET Core apps. If you want to use the previewer with .NET Framework, you should use multitargeting (hint: you can have everything targeting `netstandard`, it's only final executable that needs to target .NET Core).
