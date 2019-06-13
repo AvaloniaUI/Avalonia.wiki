@@ -1,6 +1,6 @@
 ## Porting code from WPF
 
-When porting or adapting code from from the [Windows Presentation Foundation](https://github.com/dotnet/wpf/) project the source file must contain appropriate license headers.
+When porting or adapting code from the [Windows Presentation Foundation](https://github.com/dotnet/wpf/) project the source file must contain appropriate license headers.
 
 ```C#
 // This source file is adapted from the Windows Presentation Foundation project. 
