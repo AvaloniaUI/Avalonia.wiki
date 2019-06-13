@@ -16,6 +16,7 @@
   * [Hide Console Window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
   * [Remotely Debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform Issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
+  * [Porting code](https://github.com/AvaloniaUI/Avalonia/wiki/Porting-code-from-3rd-party-sources)
 * Architecture
   * [Overview](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
   * [Mobile Windowing](https://github.com/AvaloniaUI/Avalonia/wiki/Mobile-windowing-rendering-architecture)
