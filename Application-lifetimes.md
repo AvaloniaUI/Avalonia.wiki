@@ -53,9 +53,9 @@ Inherits: `IControlledApplicationLifetime`
 Provided by:
 - `StartWithClassicDesktopLifetime`
 
-Allows you to control your application lifetime in WindowsForms/WPF manner. Provides a way to access the list of currently opened windows, set a main window and 3 shutdown modes:
+Allows you to control your application lifetime in WindowsForms/WPF manner. Provides a way to access the list of the currently opened windows, set a main window and 3 shutdown modes:
 
-- OnLastWindowClose - shuts down the application when last window is closed
+- OnLastWindowClose - shuts down the application when the last window is closed
 - OnMainWindowClose - shuts down the application when MainWindow is closed, if MainWindow is set
 - OnExplicitShutdown - disables automatic shutdown of the application, you need to call Shutdown manually
 
