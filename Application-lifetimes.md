@@ -58,5 +58,39 @@ Currently provided by `StartLinuxFramebuffer`, will be provided by mobile backen
 
 Some platforms doesn't have a concept of a desktop `Window` and only allow one view on the screen simultaneously. For such platforms such lifetime allows you to set and change the `MainView`. For now we don't provide our own navigation stack implementation, but you can use one from ReactiveUI.
 
+## Manual lifetime management
+
+We don't force you to use our lifetime model on platforms that allow us to do so. On desktop platforms you can pass a `AppMain` delegate to `BuildAvaloniaApp.Start` and manage things manually from there:
+
+
 
 More docs will come later, for now see: https://github.com/AvaloniaUI/Avalonia/issues/2564 and https://github.com/AvaloniaUI/Avalonia/pull/2676
+
+
+```cs
+class Program
+{
+  // This method is needed for IDE previewer infrastructure
+  public static AppBuilder BuildAvaloniaApp() 
+    => AppBuilder.Configure<App>().UsePlatformDetect();
+
+  // The entry point. Things aren't ready yet, so at this point
+  // you shouldn't use any Avalonia types or anything that expects
+  // a SynchronizationContext to be ready
+  public static int Main(string[] args) 
+    => BuildAvaloniaApp().Start(AppMain, args);
+
+  static void AppMain(Application app, string[] args)
+  {
+     // A cancellation token source that will be used to stop the main loop
+     var cts = new CancellationTokenSource();
+     
+     // Do you startup code here
+     new Window().Show();
+
+     // Start the main loop
+     app.Run(cts.Token;);
+  }
+}
+```
+
