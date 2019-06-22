@@ -32,7 +32,7 @@ public override void OnFrameworkInitializationCompleted()
 }
 ```
 
-This method is called when the framework is ready to use and `Application.ApplicationLifetime` property contains the chosen lifetime.
+This method is called when the framework is ready to use and `Application.ApplicationLifetime` property contains the chosen lifetime if any.
 
 ## Lifetime types
 
