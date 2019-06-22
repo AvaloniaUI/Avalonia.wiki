@@ -1,5 +1,9 @@
 # 0.8 -> Nightly
 
+## Application startup
+
+The preferred way of managing app startup and lifetime is now using [lifetimes](https://github.com/AvaloniaUI/Avalonia/wiki/Application-lifetimes). You still can use AppMain approach introduced in 0.8 for more fine-grained control, but some of Application.Run/AppBuilder.Start overloads were removed or deprecated.
+
 ## XAML
 - x:Class is now mandatory for XAML files with codebehind (windows, user controls, `App.cs`, etc)
 - Class constructors and codebehind event handlers must be public
