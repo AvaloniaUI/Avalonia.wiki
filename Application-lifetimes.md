@@ -4,7 +4,7 @@ Platforms are not created equal. The lifetime management that we are used to in 
 
 ## How do lifetimes work?
 
-The preferred way of initializing your application on desktop is now:
+The preferred way of initializing your application on desktop is:
 ```cs
 class Program
 {
@@ -32,7 +32,7 @@ public override void OnFrameworkInitializationCompleted()
 }
 ```
 
-This method is called when the framework is ready to use and `ApplicationLifetime` property contains the chosen lifetime if any. If your application is run in design mode by IDE previewer process, `ApplicationLifetime` is null
+This method is called when the framework is ready to use and `ApplicationLifetime` property contains the chosen lifetime if any. If your application is run in design mode by IDE previewer process, `ApplicationLifetime` is `null`.
 
 ## Lifetime types
 
@@ -40,12 +40,19 @@ A particular lifetime might provide different aspects, so we have a set of inter
 
 ### IControlledApplicationLifetime
 
-Currently provided by `StartWithClassicDesktopLifetime` and `StartLinuxFramebuffer`. 
-Allows you to subscribe to `Startup` and `Exit` events and explicitly shutdown the application by calling `Shutdown` method. Also provides the control of the application's exit code.
+Provided by: 
+- `StartWithClassicDesktopLifetime`
+- `StartLinuxFramebuffer`
+
+Allows you to subscribe to `Startup`  `Exit` events  and explicitly shutdown the application by calling `Shutdown` method. Also provides the control of the application's exit code.
 
 ### IClassicDesktopStyleApplicationLifetime
 
-Inherits `IControlledApplicationLifetime`, is currently provided by `StartWithClassicDesktopLifetime`.
+Inherits: `IControlledApplicationLifetime`
+
+Provided by:
+- `StartWithClassicDesktopLifetime`
+
 Allows you to control your application lifetime in WindowsForms/WPF manner. Provides a way to access the list of currently opened windows, set a main window and 3 shutdown modes:
 
 - OnLastWindowClose - shuts down the application when last window is closed
@@ -54,7 +61,9 @@ Allows you to control your application lifetime in WindowsForms/WPF manner. Prov
 
 ### ISingleViewApplicationLifetime
 
-Currently provided by `StartLinuxFramebuffer`, will be provided by mobile backends.
+Provided by:
+- `StartLinuxFramebuffer`
+- mobile platforms (WIP)
 
 Some platforms doesn't have a concept of a desktop `Window` and only allow one view on the screen simultaneously. For such platforms such lifetime allows you to set and change the `MainView`. For now we don't provide our own navigation stack implementation, but you can use one from ReactiveUI.
 
