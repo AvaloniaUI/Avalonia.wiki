@@ -21,6 +21,7 @@
   * [Overview](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
   * [Mobile Windowing](https://github.com/AvaloniaUI/Avalonia/wiki/Mobile-windowing-rendering-architecture)
   * [Extensibility](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Extensibility)
+  * [Application lifetimes](https://github.com/AvaloniaUI/Avalonia/wiki/Application-lifetimes)
 * Discussion
   * [XAML Questions](https://github.com/AvaloniaUI/Avalonia/wiki/XAML-related-questions)
   * [Wayland Limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
