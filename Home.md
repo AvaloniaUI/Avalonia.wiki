@@ -1,3 +1,8 @@
+# Documentation
+
+You can find way more documentation on http://avaloniaui.net/docs/ website.
+
+
 # Getting started
 
 You need Visual Studio 2017 with .NET Core SDK. Install our [extension](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) and create a project from template. 
