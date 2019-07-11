@@ -10,6 +10,10 @@ The preferred way of managing app startup and lifetime is now using [lifetimes](
 - `<Style>` without selector is no longer valid
 - Style selectors without type information (e. g. `<Style Selector=".myclass">`) are no longer valid, specify the target type using either `Control.myclass` or `:is(Control).myclass`
 
+## Name scopes
+
+Controls are no longer automagically registered in some random name scope that they find in the visual tree. Instead name scopes are now managed internally. If you are using XAML you probably won't notice any breaking changes since our XAML engine manages name registrations automatically, but just setting `Name` from code will no longer work, you'd have to actually register your controls and pass `INameScope` instance to bindings.
+
 # 0.7 -> 0.8
 
 ## DropDown
