@@ -14,6 +14,10 @@ The preferred way of managing app startup and lifetime is now using [lifetimes](
 
 Controls are no longer automagically registered in some random name scope that they find in the visual tree. Instead name scopes are now managed manually. If you are using XAML you probably won't notice any breaking changes since our XAML engine manages name registrations automatically, but just setting `Name` from code will no longer work, you'd have to actually register your controls and pass `INameScope` instance to bindings.
 
+## MemberSelector
+
+`ItemsControl.MemberSelector` has been removed. Instead use a `DataTemplate` with a binding to the property to be displayed.
+
 # 0.7 -> 0.8
 
 ## DropDown
