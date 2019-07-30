@@ -18,6 +18,10 @@ Controls are no longer automagically registered in some random name scope that t
 
 `ItemsControl.MemberSelector` has been removed. Instead use a `DataTemplate` with a binding to the property to be displayed.
 
+## Orientation
+
+The `Orientation` enum was moved to the Avalonia.Layout namespace.
+
 # 0.7 -> 0.8
 
 ## DropDown
