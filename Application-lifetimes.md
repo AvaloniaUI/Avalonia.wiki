@@ -99,7 +99,7 @@ class Program
      new Window().Show();
 
      // Start the main loop
-     app.Run(cts.Token;);
+     app.Run(cts.Token);
   }
 }
 ```
