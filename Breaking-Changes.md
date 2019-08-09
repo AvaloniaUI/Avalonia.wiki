@@ -22,6 +22,10 @@ Controls are no longer automagically registered in some random name scope that t
 
 The `Orientation` enum was moved to the Avalonia.Layout namespace.
 
+## AdornerDecorator
+
+Has been renamed to `VisualLayerManager`.
+
 # 0.7 -> 0.8
 
 ## DropDown
