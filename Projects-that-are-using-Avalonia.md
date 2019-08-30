@@ -47,3 +47,14 @@ Cross platform, privacy focused Bitcoin wallet.
 Cross-platform chat (Telegram client).
 
 ![egram.tel](https://raw.githubusercontent.com/egramtel/egram.tel/master/screenshot.png)
+
+
+[Jaya](https://github.com/waliarubal/Jaya)
+========
+Cross platform file explorer application for Windows, Mac and Linux operating systems. 
+
+###### Light Theme
+![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/master/Screenshots/01.png)
+
+###### Dark Theme
+![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/master/Screenshots/00.png)
