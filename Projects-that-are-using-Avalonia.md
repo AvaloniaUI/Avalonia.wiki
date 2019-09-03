@@ -27,12 +27,12 @@ The .NET C# port of libspiro - conversion between spiro control points and bezie
 
 [![img](https://i.ytimg.com/vi/wZK9MPR_UeE/maxresdefault.jpg)](https://www.youtube.com/watch?v=wZK9MPR_UeE)
 
-[AvaloniaILSpy](https://github.com/jeffreye/AvaloniaILSpy)
+[AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy)
 ===========
 
 The Avalonia port of ILSpy
 
-![AvaloniaILSpy](https://github.com/jeffreye/AvaloniaILSpy/raw/master/preview.png)
+![AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy/raw/master/preview.png)
 
 
 [Wasabi Wallet](https://github.com/zkSNACKs/WalletWasabi)
