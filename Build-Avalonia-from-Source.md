@@ -49,6 +49,11 @@ sudo apt-get install mono-complete
 sudo apt-get install referenceassemblies-pcl
 ```
 
+## Install external dependencies
+```
+sudo apt-get install castxml ttf-mscorefonts-installer
+```
+
 ## Restore NuGet packages (Not needed in MD 6.1 or above)
 ```
 mkdir -p .nuget
