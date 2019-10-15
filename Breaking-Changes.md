@@ -26,6 +26,10 @@ The `Orientation` enum was moved to the Avalonia.Layout namespace.
 
 Has been renamed to `VisualLayerManager`.
 
+## BeginResizeDrag & BeginMoveDrag 
+
+Both BeginResizeDrag and BeginMoveDrag now has an additional `PointerPressedEventArg` parameter. 
+
 # 0.7 -> 0.8
 
 ## DropDown
