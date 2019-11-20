@@ -29,11 +29,11 @@ Cross platform file explorer application for Windows, Mac and Linux operating sy
 
 ![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/master/Screenshots/01.png)
 
-[Radish](https://rbmk.io)
+[Radish](https://github.com/rbmkio/radish)
 ========
 Radish — cross-platform desktop client designed exclusively for Redis
 
-![Radish - Redis GUI](https://rbmk.io/images/screenshots/main.png)
+![Radish - Redis GUI](https://github.com/rbmkio/radish/raw/master/screenshot.png)
 
 [Egram](https://github.com/egramtel/egram.tel)
 ========
