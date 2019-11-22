@@ -23,11 +23,11 @@ The Avalonia port of ILSpy
 
 ![AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy/raw/master/preview.png)
 
-[Jaya](https://github.com/waliarubal/Jaya)
+[Jaya - Cross Plat](https://github.com/waliarubal/Jaya)
 ========
-Cross platform file explorer application for Windows, Mac and Linux operating systems. 
+Jaya - Cross Plat is a small .NET Core based cross platform plug-able file explorer application which runs on Windows, Mac and Linux. It currently allows browsing of file system but will include integrations of additional cloud storage services in near future. 
 
-![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/master/Screenshots/01.png)
+![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/dev/Documents/00.png)
 
 [Radish](https://github.com/rbmkio/radish)
 ========
