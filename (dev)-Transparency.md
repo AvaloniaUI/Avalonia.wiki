@@ -2,7 +2,7 @@
 
 ## Transparency
 
-Transparency works kinda out of the box when one uses ARGB visual. The problem is that the window manager should support compositing and not all of them do. Some window managers like KWin turn off compositing when they see a GPU-intensive application (usually full-screen games) running and keep it disabled even if user alt-tabbed from said application.
+Transparency works kinda out of the box when one uses ARGB visual. The problem is that the window manager should support compositing and not all of them do. Some window managers like KWin turn off compositing when they see a GPU-intensive application (usually full-screen games) running and keep it disabled even if user has alt-tabbed from said application.
 
 Avalonia should detect if [_NET_WM_CM_Sn](https://specifications.freedesktop.org/wm-spec/latest/ar01s08.html) selection is held by the window manager. `n` is the number of the screen. Since Avalonia only uses one screen, such number should be obtained from `XDefaultScreen`.
 
