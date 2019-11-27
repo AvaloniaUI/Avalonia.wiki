@@ -1,3 +1,24 @@
+Alpha-transparency and blur behind have various support across platform, the support for those features can also be sometimes turned on and off during a singe user session due to various reasons.
+
+So Avalonia should support different transparency *requests* from the application and apply the best matching mode supported by the current platform. The proposed list of requests are:
+
+- `DoNotCare` - window has no preference regarding the transparency, Avalonia is free to choose the best performance mode
+- `WantsTransparency` - window needs transparency without blurbehind
+- `WantsBlurBehind` - window needs transparency with blurbehind
+- `RequiresTransparency` - window *really* needs transparency, Avalonia should use APIs with poor performance like `UpdateLayeredWindow` with GPU->CPU->GPU transfer if necessary. Note, that some platforms will still not provide transparency support even if requested this way.
+
+When application runs on a particular platform and the mode is chosen or changed later, Avalonia should set `Transparency.CurrentMode` attached property on the window to inform it that transparency/blurbehind are enabled. The property should hold a class like this:
+
+```cs
+class TransparencyMode
+{
+    public bool TransparencyEnabled {get;}
+    public bool BlurBehindEnabled {get;}
+}
+```
+```
+
+
 # X11
 
 ## Transparency
