@@ -25,7 +25,9 @@ The Avalonia port of ILSpy
 
 [Jaya - Cross Plat](https://github.com/waliarubal/Jaya)
 ========
-Jaya - Cross Plat is a small .NET Core based cross platform plug-able file explorer application which runs on Windows, Mac and Linux. It currently allows browsing of file system but will include integrations of additional cloud storage services in near future. 
+**Jaya - Cross Plat** is a small .NET Core based cross platform file explorer application which runs on Windows, Mac and Linux. Its goal is very simple, *"To allow browsing and managing of several file systems simultaneously using a one  application which should work and look similar on all platforms it supports."*.
+
+Application is designed to be plug-able from the ground up i.e. anyone with experience of working with .NET Framework will be able to add support for new storage services by implementing a simple plugin.
 
 ![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/dev/Documents/00.png)
 
