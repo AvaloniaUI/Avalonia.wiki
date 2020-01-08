@@ -1,5 +1,3 @@
-Note: This page describes changes made in 0.9 nightly builds. 
-
 Platforms are not created equal. The lifetime management that we are used to in Windows Forms and WPF can work only on desktop-style platforms. AvaloniaUI is a cross-platform framework, so to help your application to be portable, we provide different lifetime models for your application and allow you to control everything manually if platform allows us to do so.
 
 ## How do lifetimes work?
