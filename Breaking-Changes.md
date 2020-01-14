@@ -1,4 +1,10 @@
-# 0.8 -> 0.9 RC
+# 0.9 - 0.10
+
+## DrawingContext
+
+- Removed opacity parameter from `DrawingContext.DrawImage` - instead use `PushOpacity` before drawing the image
+
+# 0.8 -> 0.9
 
 ## Application startup
 
