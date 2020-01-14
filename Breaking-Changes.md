@@ -4,6 +4,11 @@
 
 - Removed opacity parameter from `DrawingContext.DrawImage` - instead use `PushOpacity` before drawing the image
 
+## Typeface/FormattedText
+
+- `FontSize` is no longer part of `TypeFace` - it can now be found on `FormattedText`
+- `FormattedText.Wrapping` is now called `TextWrapping`
+
 # 0.8 -> 0.9
 
 ## Application startup
