@@ -1,5 +1,14 @@
 # 0.9 -> 0.10
 
+## Avalonia Properties
+
+- If your readonly property fields are declared as of type `AvaloniaProperty<T>` then you should change them to `StyledProperty<>` or `DirectProperty<,>` fields
+- The signature for `OnPropertyChanged` has changed and is now a generic method in order to avoid allocation and boxing. To cast the `oldValue` and `newValue` parameters to a concrete type, use `.ValueOrDefault<T>()` on `Optional<T>` and `BindingValue<T>`
+
+## Binding
+
+- Many `AvaloniaObject.Bind()` overloads have been moved to be extension methods, so you may have to add `this.` to your `Bind()` call when binding to this
+
 ## DrawingContext
 
 - Removed opacity parameter from `DrawingContext.DrawImage` - instead use `PushOpacity` before drawing the image
