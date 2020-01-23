@@ -4,6 +4,7 @@
 
 - If your readonly property fields are declared as of type `AvaloniaProperty<T>` then you should change them to `StyledProperty<>` or `DirectProperty<,>` fields
 - The signature for `OnPropertyChanged` has changed and is now a generic method in order to avoid allocation and boxing. To cast the `oldValue` and `newValue` parameters to a concrete type, use `.ValueOrDefault<T>()` on `Optional<T>` and `BindingValue<T>`
+- Avalonia properties now take a separate validation and coercion callback the same as WPF. The validation callback cannot be overridden, though the coercion callback can.
 
 ## Binding
 
