@@ -1,4 +1,4 @@
-We are trying to deprecate API before removing it. However breaking changes are sometimes unavoidable, due to either high performance impact of the old design or due to major changes in the corresponding subsystem. The list of API areas where changes are planned and most likely unavoidable can be found [here](https://github.com/AvaloniaUI/Avalonia/issues/3538).
+Breaking changes are sometimes unavoidable. We are trying to deprecate API before removing it, but it's not always possible due to either high performance impact of the old design or due to major changes in the corresponding subsystem. The list of API areas where changes are planned and most likely unavoidable can be found [here](https://github.com/AvaloniaUI/Avalonia/issues/3538).
 
 
 # 0.9 -> 0.10
