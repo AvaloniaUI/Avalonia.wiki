@@ -43,6 +43,12 @@ Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalo
 
 `app` - the path to the final app executable (e. g. `App.dll` (.NET Core) or `App.exe` (.NET Framework)). Should be after  other parameters
 
+
+Example previewer invocation:
+```bash
+~/Projects/ControlCatalogStandalone/ControlCatalog.NetCore/bin/Debug/netcoreapp3.0$ dotnet exec --depsfile ControlCatalog.NetCore.deps.json --runtimeconfig ControlCatalog.NetCore.runtimeconfig.json  ~/.nuget/packages/avalonia/0.9.0/tools/netcoreapp2.0/designer/Avalonia.Designer.HostApp.dll --method avalonia-remote --transport tcp-bson://127.0.0.1:26434 ControlCatalog.NetCore.dll 
+```
+
 ## `tcp-bson` wire protocol
 
 | Payload Length (N) | Message type GUID | Payload |
