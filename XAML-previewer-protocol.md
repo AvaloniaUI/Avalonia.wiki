@@ -9,14 +9,17 @@ The path could be retrieved from `AvaloniaPreviewerNetCoreToolPath` and `Avaloni
 Previewer requires the final app executable that has `BuildAvaloniaApp` in the class that contains the application entry point and some information required to load app dependencies. 
 Let's say that said executable is named `App.dll` (.NET Core) or `App.exe` (.NET Framework).
 
-### .NET Core: 
+### .NET Core:
+
+IDE is required to run previewer with depsfile and runtimeconfig from the final app executable. Previewer should be run with app build output directory set as the current directory.
+
 ```
 dotnet exec --depsfile ./App.deps.json --runtimeconfig ./App.runtimeconfig.json $(AvaloniaPreviewerNetCoreToolPath)
 ```
 
 ### .NET Framework
 
-Just run the executable from the application build output directory
+Just run the executable from `AvaloniaPreviewerNetFullToolPath` msbuild property with the application build output directory set as the current directory.
 
 ## Configuring previewer modes
 
