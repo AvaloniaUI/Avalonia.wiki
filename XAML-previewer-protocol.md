@@ -41,6 +41,8 @@ Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalo
 - `avalonia-remote` previewer will act as Avalonia Remote widget protocol server and will send rendered frames using the same connection to the IDE
 - `html` (WIP [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273) - previewer start an http server on address specified by `--html-url` that would display rendered XAML to any browser that's compatible with websockets and HTML5 canvas
 
+`app` - the path to the final app executable (e. g. `App.dll` (.NET Core) or `App.exe` (.NET Framework)). Should be after  other parameters
+
 ## `tcp-bson` wire protocol
 
 | Payload Length (N) | Message type GUID | Payload |
