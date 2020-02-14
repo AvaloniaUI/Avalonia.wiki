@@ -2,7 +2,7 @@ XAML previewer is a standalone executable file shipped with Avalonia's NuGet pac
 
 ## Resolving previewer paths
 
-The path could be retrieved from `AvaloniaPreviewerNetCoreToolPath` and `AvaloniaPreviewerNetFullToolPath` MSBuild properties set by NuGet package.
+The path could be retrieved from `AvaloniaPreviewerNetCoreToolPath` and `AvaloniaPreviewerNetFullToolPath` MSBuild properties set by `Avalonia` NuGet package.
 
 ## Running the previewer process 
 
