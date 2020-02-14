@@ -57,7 +57,7 @@ A NuGet package [Avalonia.Remote.Protocol](https://www.nuget.org/packages/Avalon
 
 Previewer connects to the IDE and sends `StartDesignerSessionMessage` with session id from `--session-id` command line argument.
 
-With `avalonia-remote` transport IDE sends ClientSupportedPixelFormatsMessage with supported pixel formats and `ClientRenderInfoMessage` with DPI settings. IDE is expected to send `ClientRenderInfoMessage` on DPI change. IDE should not send those messages with other transports.
+With `avalonia-remote` transport IDE sends ClientSupportedPixelFormatsMessage with supported pixel formats and `ClientRenderInfoMessage` with DPI settings. IDE is expected to send `ClientRenderInfoMessage` on DPI change. IDE should not send those messages with transports other than `avalonia-remote`.
 
 ### Sending XAML updates
 
