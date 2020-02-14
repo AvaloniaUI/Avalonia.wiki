@@ -1,0 +1,52 @@
+XAML previewer is a standalone executable file shipped with Avalonia's NuGet package. It communicates with the IDE process via a tcp socket and supports various ways of presenting the rendered XAML
+
+## Resolving previewer paths
+
+The path could be retrieved from `AvaloniaPreviewerNetCoreToolPath` and `AvaloniaPreviewerNetFullToolPath` MSBuild properties set by NuGet package.
+
+## Running the previewer process 
+
+Previewer requires the final app executable that has `BuildAvaloniaApp` in the class that contains the application entry point and some information required to load app dependencies. 
+Let's say that said executable is named `App.dll` (.NET Core) or `App.exe` (.NET Framework).
+
+### .NET Core: 
+```
+dotnet exec --depsfile ./App.deps.json --runtimeconfig ./App.runtimeconfig.json $(AvaloniaPreviewerNetCoreToolPath)
+```
+
+### .NET Framework
+
+Just run the executable from the application build output directory
+
+## Configuring previewer modes
+
+If you went through the previous steps, the previewer should now print something like:
+```
+Usage: --transport transport_spec --session-id sid --method method app
+
+Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalonia-remote MyApp.exe
+
+```
+
+
+`--transport` allows you to configure the messaging transport. Currently only TCP transport with BSON-serialized messages is supported. The IDE process is supposed to listen on some port and pass `tcp-bson://{host}:{port}/` uri to the previewer
+
+`--session-id` allows you to distinguish between previewer instances that are connecting to the same listening socket on the IDE side. Specifying that argument will make the previewer to send you session id as a part of the initial message set
+
+`--method` sets the communication method.
+- `win32` previewer will send you an HWND it renders its contents to
+- `avalonia-remote` previewer will act as Avalonia Remote widget protocol server
+- `html` (WIP [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273) - previewer start an http server on address specified by `--html-url` that would display rendered XAML to any browser that's compatible with websockets and HTML5 canvas
+
+## `tcp-bson` wire protocol
+
+| Payload Length (N) | Message type GUID | Payload |
+|-|-|-|
+| 4 bytes little endian | 16 bytes (binary representation of System.Guid) | N bytes|
+
+Messages are encoded in BSON and are defined in:
+https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/ViewportMessages.cs
+https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/InputMessages.cs
+https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/DesignMessages.cs
+
+A NuGet package [Avalonia.Remote.Protocol](https://www.nuget.org/packages/Avalonia.Remote.Protocol/) contains a reference implementation in `BsonTcpTransport` class
