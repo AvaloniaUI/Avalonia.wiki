@@ -36,7 +36,7 @@ Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalo
 
 `--session-id` allows you to distinguish between previewer instances that are connecting to the same listening socket on the IDE side. Specifying that argument will make the previewer to send you session id as a part of the initial message set
 
-`--method` sets the communication method.
+`--method` sets the preview presentation method.
 - `win32` previewer will send you an HWND it renders its contents to
 - `avalonia-remote` previewer will act as Avalonia Remote widget protocol server
 - `html` (WIP [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273) - previewer start an http server on address specified by `--html-url` that would display rendered XAML to any browser that's compatible with websockets and HTML5 canvas
