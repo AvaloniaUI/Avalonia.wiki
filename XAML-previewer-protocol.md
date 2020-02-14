@@ -45,8 +45,47 @@ Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalo
 | 4 bytes little endian | 16 bytes (binary representation of System.Guid) | N bytes|
 
 Messages are encoded in BSON and are defined in:
-https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/ViewportMessages.cs
-https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/InputMessages.cs
-https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/DesignMessages.cs
+- https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/ViewportMessages.cs
+- https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/InputMessages.cs
+- https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/DesignMessages.cs
 
-A NuGet package [Avalonia.Remote.Protocol](https://www.nuget.org/packages/Avalonia.Remote.Protocol/) contains a reference implementation in `BsonTcpTransport` class
+A NuGet package [Avalonia.Remote.Protocol](https://www.nuget.org/packages/Avalonia.Remote.Protocol/) contains a reference implementation in `BsonTcpTransport` class.
+
+## Protocol workflow
+
+### Initial handshake
+
+Previewer connects to the IDE and sends `StartDesignerSessionMessage` with session id from `--session-id` command line argument.
+
+With `avalonia-remote` transport IDE sends ClientSupportedPixelFormatsMessage with supported pixel formats and `ClientRenderInfoMessage` with DPI settings. IDE is expected to send `ClientRenderInfoMessage` on DPI change. IDE should not send those messages with other transports.
+
+### Sending XAML updates
+
+IDE sends `UpdateXamlMessage` with:
+- `Xaml` - Full XAML text
+- `XamlFileProjectPath` - path to the XAML file in the project leading `/` and with `/` as path separator char. E. g. `/MyDir/MyFile.xaml`. Is required for `IUriContext.BaseUri`.
+- `AssemblyPath` - the full path of the assembly that was generated from the project that contains the XAML file in the previewed application path directory
+
+Previewer responds with a `UpdateXamlResultMessage`. If `win32` transport is used and XAML is loaded successfully, `Handle` property will contain an HWND.
+
+If XAML is loaded successfully, previewer will update the rendered image using the current method
+
+## Methods
+
+### `win32`
+
+Previewer will send HWND with UpdateXamlResultMessage, IDE is required to reparent that HWND to its own window
+
+### `html`
+
+Currently WIP: [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273)
+
+IDE is required to pass an local url with a free port number in `--html-url` argument. IDE is expected to feed said url to a WebView or a standalone browser of IDE's choice
+
+### `avalonia-remote`
+
+IDE is required to send `ClientSupportedPixelFormatsMessage` and `ClientRenderInfoMessage` as a part of the handshake.
+
+Previewer will send rendered XAML in `FrameMessage`s. IDE is required to respond with `FrameReceivedMessage` with the last `SequenceId` from a `FrameMessage` it has received.
+
+If IDE wishes to allow mouse and keyboard interaction with the previewer, IDE may opt to send messages defined in https://github.com/AvaloniaUI/Avalonia/blob/master/src/Avalonia.Remote.Protocol/InputMessages.cs
