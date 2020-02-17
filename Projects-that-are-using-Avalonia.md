@@ -1,3 +1,5 @@
+Note: this list consists only of *Open Source* projects.
+
 [FVim](https://github.com/yatli/fvim)
 ========
 
