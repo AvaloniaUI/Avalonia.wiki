@@ -1,3 +1,10 @@
+[FVim](https://github.com/yatli/fvim)
+========
+
+Cross platform Neovim front-end UI, built with F# + Avalonia.
+
+![image](https://raw.githubusercontent.com/yatli/fvim/master/images/screenshot.png)
+
 [AvalonStudio](https://github.com/VitalElement/AvalonStudio)
 ========
 Cross platform IDE written in C#
