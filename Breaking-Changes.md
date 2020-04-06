@@ -22,6 +22,10 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 - `FontSize` is no longer part of `TypeFace` - it can now be found on `FormattedText`
 - `FormattedText.Wrapping` is now called `TextWrapping`
 
+## DevTools
+
+`Avalonia.Diagnostics` is now a separate NuGet package so if you're using `AttachDevTools` you'll have to add a reference to that.
+
 # 0.8 -> 0.9
 
 ## Application startup
