@@ -38,7 +38,7 @@ The Avalonia port of ILSpy
 
 Application is designed to be plug-able from the ground up i.e. anyone with experience of working with .NET Framework will be able to add support for new storage services by implementing a simple plugin.
 
-![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/dev/Documents/06.png)
+![Jaya](https://raw.githubusercontent.com/waliarubal/Jaya/dev/doc/06.png)
 
 [Radish](https://github.com/rbmkio/radish)
 ========
