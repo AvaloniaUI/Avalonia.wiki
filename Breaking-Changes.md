@@ -26,6 +26,9 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 `Avalonia.Diagnostics` is now a separate NuGet package so if you're using `AttachDevTools` you'll have to add a reference to that.
 
+## OnTemplateApplied
+`OnTemplatedApplied` has been renamed to on `OnApplyTemplate`.
+
 # 0.8 -> 0.9
 
 ## Application startup
