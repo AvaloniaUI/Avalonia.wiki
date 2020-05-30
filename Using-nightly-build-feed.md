@@ -4,6 +4,17 @@ Add `https://www.myget.org/F/avalonia-ci/api/v2` to your package sources:
 
 ![Package sources](http://i.imgur.com/PcjzW8G.png)
 
+If you are willing to edit a solution-wide `nuget.config` file manually, then you can copy and paste this one:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <packageSources>
+    <add key="AvaloniaCI" value="https://www.myget.org/F/avalonia-ci/api/v2" />
+  </packageSources>
+</configuration>
+```
+
 # Update Installed Packages
 
 Update your package using Avalonia feed:
