@@ -29,6 +29,9 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 ## OnTemplateApplied
 `OnTemplatedApplied` has been renamed to on `OnApplyTemplate`.
 
+## DatePicker
+`DatePicker` was renamed to `CalendarDatePicker`. A `DatePicker` control has been added.
+
 # 0.8 -> 0.9
 
 ## Application startup
