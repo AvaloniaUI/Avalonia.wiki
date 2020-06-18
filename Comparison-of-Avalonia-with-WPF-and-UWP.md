@@ -43,8 +43,8 @@ Legend:
   <td>x:Static</td>
   <td>✔</td>
   <td>✔</td>
-  <td>✖</td>
-  <td></td>
+  <td>⚡</td>
+  <td>x:Static could be replaced with x:Bind</td>
  </tr>
  <tr>
   <td>x:Type</td>
@@ -92,7 +92,7 @@ Legend:
   <td>✔</td>
   <td>✔</td>
   <td>✖</td>
-  <td>Very useful feature in WPF for advanced binding scenearios no longer exists for UWP. UWP does have function binding with x:Bind though (Used to re-implement converter logic).</td>
+  <td>Very useful feature in WPF for advanced binding scenarios no longer exists for UWP. UWP does have function binding with x:Bind though (Used to re-implement converter logic).</td>
  </tr>
  <tr>
   <td>ICommand</td>
@@ -114,6 +114,13 @@ Legend:
   <td>✔</td>
   <td>✖</td>
   <td>XAML such as `{Binding DateValue, StringFormat=Date: {0:dddd yyyy-MM-dd}}` isn't supported in UWP and requires custom converters.</td>
+ </tr>
+ <tr>
+  <td>Functions in binding</td>
+  <td>✖</td>
+  <td>✖</td>
+  <td>✔</td>
+  <td>x:Bind in UWP supports OneWay and TwoWay function binding that can replace converters.</td>
  </tr>
 </table>
 
@@ -332,7 +339,7 @@ This section describes the differences in controls in vanilla WPF and UWP (with 
 | &#10006;                 | &#10006;                 |	AppBarButton	          | |
 | &#10006;                 | &#10006;                 |	AppBarSeparator	       | |
 | &#10006;                 | &#10006;                 | AppBarToggleButton	    | |
-| &#10006;                 | &#10006;                 |	AutoSuggestBox	        | |
+| AutoCompleteBox                 | &#10006;                 |	AutoSuggestBox	        | AutoCompleteBox doesn't support query events |
 | Border                   | Border                   |	Border	                | |
 | BulletDecorator	         |	&#10006;               | |
 | Button                   | Button                   |	Button	                | |
@@ -386,8 +393,8 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | &#10006;                 |	ParallaxView	          | |
 | TextBox (PasswordChar)              | PasswordBox              |	PasswordBox	           | |
 | &#10006;                 | &#10006;                 |	PersonPicture		        | |
-| Tab Control                 | &#10006;                 |	Pivot		                | |
-| Tab Item                 | &#10006;                 |	PivotItem		            | |
+| TabControl                 | TabControl                 |	Pivot		                | |
+| TabItem                 | TabItem                 |	PivotItem		            | |
 | Popup                    | Popup                    |	Popup		                | |
 | &#10006;                 | PrintDialog		            |	&#10006;               | |
 | ProgressBar              | ProgressBar              |	ProgressBar		          | |
@@ -413,7 +420,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | StackPanel	              | StackPanel	              | StackPanel	            | |
 | &#10006;                 | StatusBar		              | &#10006;               | No longer a UI convention |
 | &#10006;                 | &#10006;                 | SwipeControl	          | First introduced in the Windows UI Library |
-| TabControl	              | TabControl	              | TabView	               | First introduced in the Windows UI Library |
+| &#10006;	              | &#10006;	              | TabView	               | First introduced in the Windows UI Library |
 | &#10006;                 | &#10006;                 |	TeachingTip            |	First introduced in the Windows UI Library |
 | TextBlock                | TextBlock                |	TextBlock	             | |
 | TextBox                  | TextBox                  |	TextBox	               | |
