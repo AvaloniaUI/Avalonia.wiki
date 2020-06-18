@@ -354,7 +354,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 |	&#10006;               | DocumentViewer		         |	&#10006;               | |
 | &#10006;                 | &#10006;                 |	DropDownButton	        | First introduced in the Windows UI Library |
 | Expander	                | Expander	                | &#10006;               |	Available for UWP in the Windows Community Toolkit |
-| &#10006;                 | &#10006;                 |	FlipView	              | |
+| Carousel                 | &#10006;                 |	FlipView	              | |
 | &#10006;                 | FlowDocumentPageViewer		 |	&#10006;               | |
 | &#10006;                 | FlowDocumentReader		     |	&#10006;               | |
 | &#10006;                 | FlowDocumentScrollViewer |	&#10006;               | |
