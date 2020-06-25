@@ -3,7 +3,6 @@
   * [Runtime Requirements](https://github.com/AvaloniaUI/Avalonia/wiki/Runtime-Requirements)
   * [Roadmap](https://github.com/AvaloniaUI/Avalonia/wiki/The-Plan)
   * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
-  * [Controls](https://github.com/AvaloniaUI/Avalonia/wiki/Controls)
   * [Control Gallery](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
