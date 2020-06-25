@@ -23,7 +23,6 @@
   * [Extensibility](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Extensibility)
   * [Application lifetimes](https://github.com/AvaloniaUI/Avalonia/wiki/Application-lifetimes)
 * Discussion
-  * [XAML Questions](https://github.com/AvaloniaUI/Avalonia/wiki/XAML-related-questions)
   * [Wayland Limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
   * [Skia Backend](https://github.com/AvaloniaUI/Avalonia/wiki/Skia-backend-and-text-layout)
   * [Composition Engine](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Composition-Engine-Discussion-Research)
