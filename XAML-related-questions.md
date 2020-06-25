@@ -1,3 +1,0 @@
-- We should probably move type converters to Avalonia.Markup
-- We should probably get rid of that Sprache cancer in Avalonia.Markup.Xaml
-- In WPF setters/getters (even for attached properties) might be ignored altogether. Old OmniXAML-based implementation was still calling them. I'm not sure what behavior should be implemented by Avalonia
