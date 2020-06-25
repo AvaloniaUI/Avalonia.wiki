@@ -12,7 +12,6 @@
 * Development
   * [Build From Source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
-  * [Cake Build Script](https://github.com/AvaloniaUI/Avalonia/wiki/Using-Cake-build-script)
   * [Hide Console Window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
   * [Remotely Debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform Issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
@@ -24,7 +23,5 @@
   * [Application lifetimes](https://github.com/AvaloniaUI/Avalonia/wiki/Application-lifetimes)
 * Discussion
   * [Wayland Limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
-  * [Skia Backend](https://github.com/AvaloniaUI/Avalonia/wiki/Skia-backend-and-text-layout)
-  * [Composition Engine](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-Composition-Engine-Discussion-Research)
   * [Complaints List](https://github.com/AvaloniaUI/Avalonia/wiki/kekekeks's-complaints-list)
   * [Suggested Names](https://github.com/AvaloniaUI/Avalonia/wiki/Suggested-Names)
