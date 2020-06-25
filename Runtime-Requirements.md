@@ -10,7 +10,7 @@ Linux
 - Debian 9 (Stretch)+
 - Ubuntu 16.04+
 - Fedora 30+
-- Skia is built against glibc 2.13. If your distro ships with older one or uses something else instead, you need to build your own libSkiaSharp.so at https://github.com/mono/SkiaSharp . We provide a precompiled binary *only* for Intel x86-64. ARM/ARM64 support is planned.
+- Skia is built against glibc. If your distro uses something else instead, you need to build your own libSkiaSharp.so at https://github.com/mono/SkiaSharp . We provide a precompiled binary *only* for Intel x86-64. ARM/ARM64 support is planned.
 
 macOS
 ====
