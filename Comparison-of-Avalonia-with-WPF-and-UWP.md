@@ -60,6 +60,13 @@ Legend:
   <td>✖</td>
   <td>UWP only implements a subset of the full markup extension support in WPF. This area needs to be expanded upon in the future.</td>
  </tr>
+ <tr>
+  <td>Compiled Bindings</td>
+  <td>✔</td>
+  <td>✖</td>
+  <td>✖</td>
+  <td></td>
+ </tr>
 </table>
  
 ### Binding
