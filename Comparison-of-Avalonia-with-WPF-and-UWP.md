@@ -404,7 +404,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | &#10006;                 |	RatingControl		        | |
 | Rectangle                | Rectangle                |	Rectangle		            | |
 | &#10006;                 | &#10006;                 |	RefreshContainer	      | First introduced in the Windows UI Library |
-| &#10006;                 | &#10006;                 |	RelativePanel		        | |
+| RelativePa               | &#10006;                 |	RelativePanel		        | |
 | RepeatButton             | RepeatButton             |	RepeatButton	          | |
 | &#10006;                 | RichTextBox              |	RichEditBox	           | |
 | &#10006;                 | &#10006;                 |	RichTextBlock	         | |
