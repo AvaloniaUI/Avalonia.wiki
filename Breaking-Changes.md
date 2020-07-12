@@ -17,6 +17,12 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 - Many `AvaloniaObject.Bind()` overloads have been moved to be extension methods, so you may have to add `this.` to your `Bind()` call when binding to this
 
+## Pseudoclasses
+
+The static `PseudoClass` method was removed: https://github.com/AvaloniaUI/Avalonia/pull/3292
+
+The recommended way to implement pseudoclasses is now like this https://github.com/AvaloniaUI/Avalonia/pull/3292/files#diff-45a4dd48c9a2f83d7def2fd422d1423c
+
 ## DrawingContext
 
 - Removed opacity parameter from `DrawingContext.DrawImage` - instead use `PushOpacity` before drawing the image
