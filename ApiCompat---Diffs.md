@@ -6,7 +6,7 @@ This means if binary api compatibility is broken it will be a build error.
 
 If you want to disable ApiCompat during development, add `<RunApiCompat>false</RunApiCompat>` to `Directory.Build.Props` in the existing `<PropertyGroup>`.
 
-Be sure not to check this change in to git!
+Be sure not to check this change in to the repo!
 
 ## Committing an API change
 
