@@ -34,7 +34,7 @@ The recommended way to implement pseudoclasses is now like this https://github.c
 
 ## DevTools
 
-`Avalonia.Diagnostics` is now a separate NuGet package so if you're using `AttachDevTools` you'll have to add a reference to that.
+`Avalonia.Diagnostics` is now a separate NuGet [package](https://www.nuget.org/packages/Avalonia.Diagnostics) so if you're using `AttachDevTools` you'll have to add a reference to that.
 
 ## OnTemplateApplied
 `OnTemplatedApplied` has been renamed to on `OnApplyTemplate`.
