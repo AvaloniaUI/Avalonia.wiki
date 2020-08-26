@@ -4,7 +4,7 @@ Add `https://www.myget.org/F/avalonia-ci/api/v2` to your package sources:
 
 ![Package sources](http://i.imgur.com/PcjzW8G.png)
 
-If you are creating a `nuget.config` file manually, then you can copy and paste this one:
+If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/reference/nuget-config-file) file manually, then you can copy and paste this one:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -13,6 +13,17 @@ If you are creating a `nuget.config` file manually, then you can copy and paste 
     <add key="AvaloniaCI" value="https://www.myget.org/F/avalonia-ci/api/v2" />
   </packageSources>
 </configuration>
+```
+
+Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directory.Build.props`](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build) like this:
+```xml
+<Project>
+  <PropertyGroup>
+    <RestoreSources>
+      https://www.myget.org/F/avalonia-ci/api/v2;
+    </RestoreSources>
+  </PropertyGroup>
+</Project>
 ```
 
 # Update Installed Packages
