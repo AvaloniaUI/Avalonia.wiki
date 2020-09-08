@@ -42,6 +42,10 @@ The recommended way to implement pseudoclasses is now like this https://github.c
 ## DatePicker
 `DatePicker` was renamed to `CalendarDatePicker`. A `DatePicker` control has been added.
 
+## Logging
+
+The `LogToDebug` method has moved from the `Avalonia.Logging.Serilog` namesapce to the `Avalonia` namespace. Remove `using Avalonia.Logging.Serilog;` to fix.
+
 # 0.8 -> 0.9
 
 ## Application startup
