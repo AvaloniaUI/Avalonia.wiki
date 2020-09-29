@@ -44,7 +44,7 @@ If you still can't update to nightly version try to uninstall `Avalonia` package
 
 # All builds feed
 
-*Every* build (even from PRs and random branches) is getting published to https://nuget.avaloniaui.net/repository/avalonia-all/
+*Every* build (even from PRs and random branches) is getting published to https://nuget.avaloniaui.net/repository/avalonia-all/index.json
 
 To get the version for a particular build you need to check the build number from the build on Azure Pipelines. Then you can use this build to determine PR package version (or just see the logs on Azure).
 
