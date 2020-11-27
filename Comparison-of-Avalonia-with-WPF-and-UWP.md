@@ -387,7 +387,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 |	ItemsControl	          | &#10006;                 |	ItemsControl	          | |
 |	ItemsPresenter	        | &#10006;                 |	ItemsPresenter	        | |
 |	ItemsRepeater	         | &#10006;                 |	ItemsRepeater	         | First introduced in the Windows UI Library |
-| &#10006;                 | Label		                  | &#10006;               | For compatiblity with Windows Forms |
+| Label                 | Label		                  | &#10006;               | For compatiblity with Windows Forms |
 | ListBox                  | ListBox                  |	ListBox	               | |
 | &#10006;                 | ListView	                | ListView	              | |
 | &#10006;                 | &#10006;                 | MapControl	            | |
@@ -411,7 +411,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | &#10006;                 |	RatingControl		        | |
 | Rectangle                | Rectangle                |	Rectangle		            | |
 | &#10006;                 | &#10006;                 |	RefreshContainer	      | First introduced in the Windows UI Library |
-| RelativePa               | &#10006;                 |	RelativePanel		        | |
+| RelativePanel               | &#10006;                 |	RelativePanel		        | |
 | RepeatButton             | RepeatButton             |	RepeatButton	          | |
 | &#10006;                 | RichTextBox              |	RichEditBox	           | |
 | &#10006;                 | &#10006;                 |	RichTextBlock	         | |
@@ -423,7 +423,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | Separator		              | Separator		              | &#10006;               | |
 | Slider	                  | Slider	                  | Slider                 | |
 | &#10006;                 | &#10006;                 |	SplitButton	           | First introduced in the Windows UI Library |
-| &#10006;                 |	SplitView	             | |
+| SplitView                 |	SplitView	             | |
 | StackPanel	              | StackPanel	              | StackPanel	            | |
 | &#10006;                 | StatusBar		              | &#10006;               | No longer a UI convention |
 | &#10006;                 | &#10006;                 | SwipeControl	          | First introduced in the Windows UI Library |
