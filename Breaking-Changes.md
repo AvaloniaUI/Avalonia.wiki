@@ -9,6 +9,8 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 - The signature for `OnPropertyChanged` has changed and is now a generic method in order to avoid allocation and boxing. To cast the `oldValue` and `newValue` parameters to a concrete type, use `.ValueOrDefault<T>()` on `Optional<T>` and `BindingValue<T>`
 - Avalonia properties now take a separate validation and coercion callback the same as WPF. The validation callback cannot be overridden, though the coercion callback can.
 
+- The `PropertyMetadata` class has now been renamed to `AvaloniaPropertyMetadata`.
+
 ## Routed Events
 
 - `Interactive.AddHandler` no longer returns an `IDisposable`. If you want a disposable you should call `AddDisposableHandler`: https://github.com/AvaloniaUI/Avalonia/pull/3651
