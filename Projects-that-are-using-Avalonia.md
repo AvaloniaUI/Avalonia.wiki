@@ -64,3 +64,10 @@ The .NET C# port of libspiro - conversion between spiro control points and bezie
 Git GUI client designed to be simple with game studios in mind
 
 ![gitit](https://github.com/reignstudios/Git-It-GUI/raw/master/ScreenShots/Changes.png?raw=true)
+
+[Camelot](https://github.com/IngvarX/Camelot)
+========
+
+Camelot is cross-platform file manager written in C#
+
+![image](https://raw.githubusercontent.com/IngvarX/Camelot/master/docs/Macos.png)
