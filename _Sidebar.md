@@ -16,6 +16,7 @@
   * [Remotely Debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform Issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
   * [Porting code](https://github.com/AvaloniaUI/Avalonia/wiki/Porting-code-from-3rd-party-sources)
+  * [Debugging the XAML Compiler](https://github.com/AvaloniaUI/Avalonia/wiki/Debugging-the-XAML-compiler)
   * [ApiCompat](https://github.com/AvaloniaUI/Avalonia/wiki/ApiCompat---Diffs)
 * Architecture
   * [Overview](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
