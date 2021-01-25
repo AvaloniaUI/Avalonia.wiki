@@ -9,4 +9,5 @@ You can debug the XAML compiler by running `Avalonia.Build.Tasks` and passing th
       "commandLineArgs": "$(SolutionDir)\\samples\\Sandbox\\obj\\Debug\\netcoreapp3.1\\Avalonia\\original.dll $(SolutionDir)\\samples\\Sandbox\\bin\\Debug\\netcoreapp3.1\\Sandbox.dll.refs $(SolutionDir)\\out.dll"
     }
   }
-}```
+}
+```
