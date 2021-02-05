@@ -8,6 +8,7 @@
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
 * Help
   * [Visual Studio Previewer](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
+  * [JetBrains Rider Previewer](https://github.com/AvaloniaUI/Avalonia/wiki/JetBrains-Rider-Previewer)
   * [Raspberry Pi](https://github.com/AvaloniaUI/Avalonia/wiki/Run-an-Avalonia-application-on-Raspberry-Pi)
 * Development
   * [Build From Source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
