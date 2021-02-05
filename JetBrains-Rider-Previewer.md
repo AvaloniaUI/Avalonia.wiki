@@ -14,7 +14,7 @@ go back to plugins list and search for `AvaloniaRider` and install.
 
 ### Configure Plugin
 
-Go to menu `File` `Settings...` and select `Languages and Frameworks` tab and select `Avalonia`.
+Go to menu `File` `Settings...` and select `Languages and Frameworks` and than `Avalonia`.
 
 To make plugin work with projects than reference another projects with xaml files please choose from `Project Selection Mode` drop down `RunConfiguration`.
 
