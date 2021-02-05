@@ -6,7 +6,7 @@ The Avalonia integration for JetBrains Rider. It adds a live preview for Avaloni
 
 ### Install Plugin
 
-Go to menu `File` > `Settings...` and select `Plugins` tab. In plugins tab open `Manage Plugin Repositories...` dialog and add:
+Go to menu `File` `Settings...` and select `Plugins` tab. In plugins tab open `Manage Plugin Repositories...` dialog and add:
 ```
 https://plugins.jetbrains.com/plugins/dev/14839
 ```
@@ -14,7 +14,7 @@ go back to plugins list and search for `AvaloniaRider` and install.
 
 ### Configure Plugin
 
-Go to menu `File` > `Settings...` and select `Languages and Frameworks ` tab and select `Avalonia`.
+Go to menu `File` `Settings...` and select `Languages and Frameworks` tab and select `Avalonia`.
 
 To make plugin work with projects than reference another projects with xaml files please choose from `Project Selection Mode` drop down `RunConfiguration`.
 
