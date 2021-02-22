@@ -39,10 +39,8 @@ Open Avalonia.sln in Visual Studios 2019 or above.
 ```
 
 ---
-# Linux
+# OSX
 
-## Install external dependencies
-```
-sudo apt-get install castxml
-```
+The native interop layer requires code generation, this can be triggered by:
+`./build.sh GenerateCppHeaders`
   
