@@ -39,7 +39,7 @@ Example: --transport tcp-bson://127.0.0.1:30243/ --session-id 123 --method avalo
 `--method` sets the preview presentation method.
 - `win32` previewer will send you an HWND it renders its contents to
 - `avalonia-remote` previewer will act as Avalonia Remote widget protocol server and will send rendered frames using the same connection to the IDE
-- `html` (WIP [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273) - previewer start an http server on address specified by `--html-url` that would display rendered XAML to any browser that's compatible with websockets and HTML5 canvas
+- `html` previewer start an http server on address specified by `--html-url` that would display rendered XAML to any browser that's compatible with websockets and HTML5 canvas
 
 `app` - the path to the final app executable (e. g. `App.dll` (.NET Core) or `App.exe` (.NET Framework)). Should be after  other parameters
 
@@ -88,8 +88,6 @@ If XAML is loaded successfully, previewer will update the rendered image using t
 Previewer will send HWND with UpdateXamlResultMessage, IDE is required to reparent that HWND to its own window
 
 ### `html`
-
-Currently WIP: [#3273](https://github.com/AvaloniaUI/Avalonia/pull/3273)
 
 IDE is required to pass an local url with a free port number in `--html-url` argument. IDE is expected to feed said url to a WebView or a standalone browser of IDE's choice
 
