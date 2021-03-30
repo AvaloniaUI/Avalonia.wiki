@@ -1,3 +1,5 @@
+Originally based on [UWPvsWPF.md](https://github.com/robloo/PublicDocs/blob/master/UWPvsWPF.md) with Avalonia-specific changes. Licensed CC BY-SA 4.0
+
 ## XAML / Object Model
 
 This section lists the main differences (primarily from a XAML viewpoint) between Avaloni, UWP and WPF. 
