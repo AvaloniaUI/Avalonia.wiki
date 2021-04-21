@@ -7,4 +7,5 @@
 7) on the release for your release branch `release/0.10.1` click on the badge for "Nuget Release"
 8) Click deploy
 9) Make a release on Github releases, this will set a tag named: `0.10.1` for you. You can add release notes here.
-10) announce on gitter, twitter, etc
+10) Update the dotnet templates, rider plugin templates, visual studio templates.
+11) announce on gitter, twitter, etc
