@@ -2,7 +2,7 @@
 2) Update the version number in the file `SharedVersion.props` i.e. `<Version>0.10.1</Version>`.
 3) Push the release branch.
 4) wait for azure pipelines to finish the build.
-5) using the nightly build run a due diligence test to make sure your happy with the package.
+5) using the nightly build run a due diligence test to make sure you're happy with the package.
 6) On azure pipelines, click on "Releases" then select "Avalonia - publish myget"
 7) on the release for your release branch `release/0.10.1` click on the badge for "Nuget Release"
 8) Click deploy
