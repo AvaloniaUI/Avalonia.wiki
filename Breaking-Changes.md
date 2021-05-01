@@ -1,7 +1,14 @@
 Breaking changes are sometimes unavoidable. We are trying to deprecate API before removing it, but it's not always possible due to either high performance impact of the old design or due to major changes in the corresponding subsystem. The list of API areas where changes are planned and most likely unavoidable can be found [here](https://github.com/AvaloniaUI/Avalonia/issues/3538).
 
+# 0.11 → 0.10
 
-# 0.9 -> 0.10
+## Avalonia.ReactiveUI.Events
+
+`Avalonia.ReactiveUI.Events` will no longer supports. Use [Pharmacist.MSBuild](https://www.nuget.org/packages/Pharmacist.MSBuild/) instead. [How to use it](https://github.com/reactiveui/Pharmacist#msbuild)? For more details, see [#5423](https://github.com/AvaloniaUI/Avalonia/pull/5423)
+
+
+
+# 0.9 → 0.10
 
 ## Avalonia Properties
 
@@ -48,7 +55,7 @@ The recommended way to implement pseudoclasses is now like this https://github.c
 
 The `LogToDebug` method has moved from the `Avalonia.Logging.Serilog` namesapce to the `Avalonia` namespace. Remove `using Avalonia.Logging.Serilog;` to fix.
 
-# 0.8 -> 0.9
+# 0.8 → 0.9
 
 ## Application startup
 
@@ -80,7 +87,7 @@ Has been renamed to `VisualLayerManager`.
 
 Both `BeginResizeDrag` and `BeginMoveDrag` now has an additional `PointerPressedEventArg` parameter. 
 
-# 0.7 -> 0.8
+# 0.7 → 0.8
 
 ## DropDown
 
@@ -157,7 +164,7 @@ public static AppBuilder BuildAvaloniaApp() => AppBuilder.Configure<App>()
 
 See https://github.com/AvaloniaUI/Avalonia/pull/2368
 
-# 0.6 -> 0.7
+# 0.6 → 0.7
 ## Reactive UI
 - Projects that use ReactiveUI framework will need to migrate to Reactive UI 9.0.1 which Avalonia now uses.
 
@@ -242,7 +249,7 @@ The constructor now requires the size to be provided using PixelSize and also a 
 
 See https://github.com/AvaloniaUI/Avalonia/pull/1889
 
-# 0.5.1 -> 0.6
+# 0.5.1 → 0.6
 
 ## `BuildAvaloniaApp` and previewer.
 
