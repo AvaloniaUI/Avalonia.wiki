@@ -1,6 +1,6 @@
 # Documentation
 
-You can find way more documentation on http://avaloniaui.net/docs/ website.
+You can find way more documentation on https://docs.avaloniaui.net/ website.
 
 
 # Getting started
