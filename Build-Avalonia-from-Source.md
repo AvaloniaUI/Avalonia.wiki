@@ -42,5 +42,5 @@ Open Avalonia.sln in Visual Studios 2019 or above.
 # OSX
 
 The native interop layer requires code generation, this can be triggered by:
-`./build.sh GenerateCppHeaders`
+`./build.sh --target CompileNative`
   
