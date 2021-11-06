@@ -374,7 +374,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | FlowDocumentPageViewer		 |	&#10006;               | |
 | &#10006;                 | FlowDocumentReader		     |	&#10006;               | |
 | &#10006;                 | FlowDocumentScrollViewer |	&#10006;               | |
-| &#10006;                 | &#10006;                 |	Flyout	                | |
+| Flyout                   | &#10006;                 |	Flyout	                | |
 | &#10006;                 | Frame                    |	Frame	                 | |
 | Grid                     | Grid                     |	Grid                   | |	
 | GridSplitter	            | GridSplitter	            | &#10006;               |	Available for UWP in the Windows Community Toolkit |
@@ -396,7 +396,9 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | &#10006;                 |	MediaElement	          | |
 | &#10006;                 | &#10006;                 |	MediaTransportControls	| |
 | Menu                     | Menu                     |	MenuBar	               | First introduced in the Windows Community Toolkit then Windows UI Library |
-| ContextMenu	             | ContextMenu	             | MenuFlyout	            | |
+| MenuItem                 | MenuItem                 | MenuBarItem | |
+| MenuFlyout	             | &#10006; 	             | MenuFlyout	            | |
+| ContextMenu	             | ContextMenu	             | &#10006; 	            | |
 | &#10006;                 | &#10006;                 |	NavigationView	        | |
 | Panel		                  | Panel		                  | &#10006;               | |
 | &#10006;                 | &#10006;                 |	ParallaxView	          | |
