@@ -71,3 +71,6 @@ Git GUI client designed to be simple with game studios in mind
 Camelot is cross-platform file manager written in C#
 
 ![image](https://raw.githubusercontent.com/IngvarX/Camelot/master/docs/Macos.png)
+
+Slithin is a management application for the remarkable writing tablet written in C#
+![Slithin](https://raw.githubusercontent.com/furesoft/Slithin/main/Screenshots/notebooks.png)
