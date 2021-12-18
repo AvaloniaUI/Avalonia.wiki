@@ -75,5 +75,8 @@ Camelot is cross-platform file manager written in C#
 
 ![image](https://raw.githubusercontent.com/IngvarX/Camelot/master/docs/Macos.png)
 
+[Slithin](https://github.com/furesoft/Slithin)
+========
+
 Slithin is a management application for the remarkable writing tablet written in C#
 ![Slithin](https://raw.githubusercontent.com/furesoft/Slithin/main/Screenshots/notebooks.png)
