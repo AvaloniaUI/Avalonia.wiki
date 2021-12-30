@@ -1,6 +1,6 @@
 # NuGet Package Sources
 
-Add `https://www.myget.org/F/avalonia-ci/api/v2` to your package sources:
+Add `https://nuget.avaloniaui.net/repository/avalonia-all/index.json` to your package sources:
 
 ![Package sources](http://i.imgur.com/PcjzW8G.png)
 
@@ -10,7 +10,7 @@ If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/re
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <packageSources>
-    <add key="AvaloniaCI" value="https://www.myget.org/F/avalonia-ci/api/v2" />
+    <add key="AvaloniaCI" value="https://nuget.avaloniaui.net/repository/avalonia-all/index.json" />
   </packageSources>
 </configuration>
 ```
@@ -20,7 +20,7 @@ Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directo
 <Project>
   <PropertyGroup>
     <RestoreSources>
-      https://www.myget.org/F/avalonia-ci/api/v2;
+      https://nuget.avaloniaui.net/repository/avalonia-all/index.json;
     </RestoreSources>
   </PropertyGroup>
 </Project>
