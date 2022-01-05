@@ -7,9 +7,6 @@ You can find way more documentation on https://docs.avaloniaui.net/ website.
 
 You need Visual Studio 2019 with .NET Core SDK. Install our [extension](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio) and create a project from template. 
 
-## XAML Previewer
-XAML previewer and completion should be operational after solution build. If they aren't, try to use `FixMe` button.
-
 # Useful links
 - [Previewer issues](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
 - [Runtime Requirements](https://github.com/AvaloniaUI/Avalonia/wiki/Runtime-Requirements)
