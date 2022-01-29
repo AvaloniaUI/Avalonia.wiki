@@ -11,11 +11,7 @@ Cross platform Neovim front-end UI, built with F# + Avalonia.
 ========
 Cross platform IDE written in C#
 
-[Slithin](https://github.com/furesoft/Slithin)
-========
-
 ![image](https://camo.githubusercontent.com/f6068dc94597b2b8045aa400ad1719bdff15c541/68747470733a2f2f66696c65732e6769747465722e696d2f566974616c456c656d656e742f4176616c6f6e53747564696f2f33794d522f696d6167652e706e67)
-
 
 [Core2D](https://github.com/wieslawsoltes/Core2D)
 ===========
@@ -79,4 +75,5 @@ Camelot is cross-platform file manager written in C#
 ========
 
 Slithin is a management application for the remarkable writing tablet written in C#
+
 ![Slithin](https://raw.githubusercontent.com/furesoft/Slithin/main/Screenshots/notebooks.png)
