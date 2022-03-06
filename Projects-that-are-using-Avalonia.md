@@ -1,5 +1,13 @@
 Note: this list consists only of *Open Source* projects.
 
+[MQTT Multimeter (MQTTnetApp)](https://github.com/chkr1011/MQTTnetApp)
+========
+
+Cross platform MQTT client with payload inspection features.
+
+![image](https://raw.githubusercontent.com/chkr1011/MQTTnetApp/main/Images/Screenshots/InflightPage.png)
+
+
 [FVim](https://linkify.me/5idgkJJ)
 ========
 
