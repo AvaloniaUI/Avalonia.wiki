@@ -426,7 +426,7 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 | &#10006;                 | &#10006;                 |	SemanticZoom	          | |
 | Separator		              | Separator		              | &#10006;               | |
 | Slider	                  | Slider	                  | Slider                 | |
-| &#10006;                 | &#10006;                 |	SplitButton	           | First introduced in the Windows UI Library |
+| SplitButton                 | &#10006;                 | SplitButton	           | First introduced in the Windows UI Library |
 | SplitView                 |	SplitView	             | |
 | StackPanel	              | StackPanel	              | StackPanel	            | |
 | &#10006;                 | StatusBar		              | &#10006;               | No longer a UI convention |
@@ -438,8 +438,8 @@ CalendarDatePicker	    | DatePicker               |	CalendarDatePicker	    | UWP
 |	TimePicker	            | &#10006;                 |	TimePicker	            | |
 |	TimePickerFlyout	      | &#10006;                 |	TimePickerFlyout	      | |
 | ToggleButton             | ToggleButton             |	ToggleButton	          | |
-| &#10006;                 | &#10006;                 |	ToggleSplitButton	     | First introduced in the Windows UI Library |
-|	ToggleSwitch	          | &#10006;                 |	ToggleSwitch	          | |
+| ToggleSplitButton                 | &#10006;                 | ToggleSplitButton	     | First introduced in the Windows UI Library |
+|	ToggleSwitch	          | &#10006;                 | ToggleSwitch	          | |
 | ToolTip	                 | ToolTip	                 | ToolTip	               | |
 | TreeView                 | TreeView                 |	TreeView	              | |
 | &#10006;                 | &#10006;                 |	TwoPaneView	           | First introduced in the Windows UI Library |
