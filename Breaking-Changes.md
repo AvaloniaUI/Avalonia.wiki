@@ -8,7 +8,7 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 ## Avalonia.Themes.Fluent and Default
 
-Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not part of the main `Avalonia` nuget package. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
+Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
 
 ## Avalonia.ReactiveUI.Events
 
