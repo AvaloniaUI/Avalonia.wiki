@@ -2,10 +2,17 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 # 0.10 → 11.0
 
+## Avalonia package
+
+`Avalonia.Animation`, `Avalonia.Input`, `Avalonia.Interactivity`, `Avalonia.Layout`, `Avalonia.Visuals` and `Avalonia.Styling` assemblies were merged into a `Avalonia.Base` assembly. While API surface wasn't changed, it's still a binary breaking change, and third-party packages needs to be recompiled to work with a new version.
+
+## Avalonia.Themes.Fluent and Default
+
+Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not part of the main `Avalonia` nuget package. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
+
 ## Avalonia.ReactiveUI.Events
 
 `Avalonia.ReactiveUI.Events` will no longer be supported. Use [Pharmacist.MSBuild](https://www.nuget.org/packages/Pharmacist.MSBuild/) instead. [How to use it](https://github.com/reactiveui/Pharmacist#msbuild)? For more details, see [#5423](https://github.com/AvaloniaUI/Avalonia/pull/5423)
-
 
 
 # 0.9 → 0.10
