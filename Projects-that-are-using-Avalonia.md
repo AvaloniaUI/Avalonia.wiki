@@ -8,14 +8,14 @@ Cross platform MQTT client with payload inspection features.
 ![image](https://raw.githubusercontent.com/chkr1011/MQTTnetApp/main/Images/Screenshots/InflightPage.png)
 
 
-[FVim](https://linkify.me/5idgkJJ)
+[FVim](https://github.com/yatli/fvim)
 ========
 
 Cross platform Neovim front-end UI, built with F# + Avalonia.
 
 ![image](https://raw.githubusercontent.com/yatli/fvim/master/images/screenshot.png)
 
-[AvalonStudio](https://linkify.me/ebA0zmi)
+[AvalonStudio](https://github.com/VitalElement/AvalonStudio)
 ========
 Cross platform IDE written in C#
 
@@ -27,19 +27,19 @@ A multi-platform data driven 2D diagram editor. ([video](https://www.youtube.com
 
 [![img](https://i.ytimg.com/vi/G0iIATBWAkw/maxresdefault.jpg)](https://www.youtube.com/watch?v=G0iIATBWAkw)
 
-[Wasabi Wallet](https://linkify.me/KCBCccJ)
+[Wasabi Wallet](https://github.com/zkSNACKs/WalletWasabi)
 ========
 Cross platform, privacy focused Bitcoin wallet.
 
 ![image](https://i.imgur.com/qur36pu.png)
 
-[AvaloniaILSpy](https://linkify.me/MkmgBxh)
+[AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy)
 ===========
 The Avalonia port of ILSpy
 
 ![AvaloniaILSpy](https://github.com/icsharpcode/AvaloniaILSpy/raw/master/preview.png)
 
-[Jaya - Cross Plat](https://linkify.me/UXCi4xc)
+[Jaya - Cross Plat](https://github.com/waliarubal/Jaya)
 ========
 **Jaya - Cross Plat** is a small .NET Core based cross platform file explorer application which runs on Windows, Mac and Linux. Its goal is very simple, *"To allow browsing and managing of several file systems simultaneously using a one  application which should work and look similar on all platforms it supports."*.
 
@@ -72,7 +72,7 @@ Git GUI client designed to be simple with game studios in mind
 
 ![gitit](https://github.com/reignstudios/Git-It-GUI/raw/master/ScreenShots/Changes.png?raw=true)
 
-[Camelot](https://linkify.me/Gy17RxW)
+[Camelot](https://github.com/IngvarX/Camelot)
 ========
 
 Camelot is cross-platform file manager written in C#
