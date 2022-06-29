@@ -2,6 +2,8 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 # 0.10 → 11.0
 
+For more breaking changes in 11.0 release visit [pull request list](https://github.com/AvaloniaUI/Avalonia/pulls?q=is%3Apr+label%3Abreaking-change+closed%3A%3E2020-06-01+).
+
 ## Avalonia package
 
 `Avalonia.Animation`, `Avalonia.Input`, `Avalonia.Interactivity`, `Avalonia.Layout`, `Avalonia.Visuals` and `Avalonia.Styling` assemblies were merged into a `Avalonia.Base` assembly. While API surface wasn't changed, it's still a binary breaking change, and third-party packages needs to be recompiled to work with a new version.
@@ -10,10 +12,21 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
 
+## Virtual generic methods were removed from API
+
+Methods like OnPropertyChanged do not have generic parameter anymore. See [#7980](https://github.com/AvaloniaUI/Avalonia/pull/7980).
+
 ## Avalonia.ReactiveUI.Events
 
 `Avalonia.ReactiveUI.Events` will no longer be supported. Use [Pharmacist.MSBuild](https://www.nuget.org/packages/Pharmacist.MSBuild/) instead. [How to use it](https://github.com/reactiveui/Pharmacist#msbuild)? For more details, see [#5423](https://github.com/AvaloniaUI/Avalonia/pull/5423)
 
+## Control changes
+
+PointerEntered and PointerExited events were renamed to match UWP/WinUI naming. See [#8396](https://github.com/AvaloniaUI/Avalonia/pull/8396).
+
+NumericUpDown.Value is now a decimal property. See [#5981](https://github.com/AvaloniaUI/Avalonia/pull/5981).
+
+ManagedFileDialog is now a templated control. See [#4615](https://github.com/AvaloniaUI/Avalonia/pull/4615).
 
 # 0.9 → 0.10
 
