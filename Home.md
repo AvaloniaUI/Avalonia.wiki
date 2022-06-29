@@ -13,4 +13,4 @@ You need Visual Studio 2019 with .NET Core SDK. Install our [extension](https://
 - [Projects that are using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
 - [Using nightly NuGet feed](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
 - [Building from source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
-- [3rd-party controls](https://github.com/AvaloniaUI/Avalonia/wiki/3rd-Party-Control-Gallery)
+- [Awesome Avalonia](https://github.com/AvaloniaCommunity/awesome-avalonia)
