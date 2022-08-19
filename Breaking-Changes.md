@@ -16,7 +16,7 @@ Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not a part of th
 
 Methods like OnPropertyChanged do not have generic parameter anymore. See [#7980](https://github.com/AvaloniaUI/Avalonia/pull/7980).
 
-In additon, generic methods were removed from `IAvaloniaObject`, so if you have an instance of this interface or one of its derived interfaces (e.g. `IControl`) then you should cast to a concrete type in order to access the typed `GetValue<T>`, `SetValue<T>` etc. methods or use the extension methods in the Avalonia namespace.
+In additon, generic methods were removed from `IAvaloniaObject`, so if you have an instance of this interface or one of its derived interfaces (e.g. `IControl`) then you should cast to a concrete type in order to access the typed `GetValue<T>`, `SetValue<T>` etc. methods or use the extension methods in the `Avalonia` namespace.
 
 ## Avalonia.ReactiveUI.Events
 
