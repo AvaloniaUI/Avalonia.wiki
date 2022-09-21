@@ -30,6 +30,10 @@ NumericUpDown.Value is now a decimal property. See [#5981](https://github.com/Av
 
 ManagedFileDialog is now a templated control. See [#4615](https://github.com/AvaloniaUI/Avalonia/pull/4615).
 
+## Binding Commands to Methods
+
+When binding to methods, the method must either have no parameters or a single `object` parameter, see #8905.
+
 # 0.9 → 0.10
 
 ## Avalonia Properties
