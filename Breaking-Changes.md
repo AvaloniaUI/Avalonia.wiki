@@ -32,7 +32,7 @@ ManagedFileDialog is now a templated control. See [#4615](https://github.com/Ava
 
 ## Binding Commands to Methods
 
-When binding to methods, the method must either have no parameters or a single `object` parameter, see #8905.
+When binding to methods, the method must either have no parameters or a single `object` parameter, see [#8905](https://github.com/AvaloniaUI/Avalonia/pull/8905).
 
 # 0.9 → 0.10
 
