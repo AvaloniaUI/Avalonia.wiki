@@ -2,7 +2,7 @@
 
 To access builds from `master` branch, add `https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json` to your package sources:
 
-![Package sources](http://i.imgur.com/PcjzW8G.png)
+![Package sources](https://user-images.githubusercontent.com/47110241/197406442-62d5dbfb-0050-4c1e-98ed-eca6d74e77bf.png)
 
 If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/reference/nuget-config-file) file manually, then you can copy and paste this one:
 
@@ -30,7 +30,7 @@ Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directo
 
 Update your package using Avalonia feed:
 
-![Update](https://user-images.githubusercontent.com/47110241/197406442-62d5dbfb-0050-4c1e-98ed-eca6d74e77bf.png))
+![Update](https://user-images.githubusercontent.com/47110241/197407933-33f65a85-4fe1-45fc-b44c-2b5efbcfdb9e.png)
 
 
 # All builds feed
