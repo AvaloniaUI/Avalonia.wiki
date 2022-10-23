@@ -1,6 +1,6 @@
 # NuGet Package Sources
 
-To access builds from `master` branch, add `https://nuget.avaloniaui.net/repository/avalonia-nightly/index.json` to your package sources:
+To access builds from `master` branch, add `https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json` to your package sources:
 
 ![Package sources](http://i.imgur.com/PcjzW8G.png)
 
@@ -10,7 +10,7 @@ If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/re
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <packageSources>
-    <add key="AvaloniaCI" value="https://nuget.avaloniaui.net/repository/avalonia-nightly/index.json" />
+    <add key="AvaloniaCI" value="https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json" />
   </packageSources>
 </configuration>
 ```
@@ -20,7 +20,7 @@ Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directo
 <Project>
   <PropertyGroup>
     <RestoreSources>
-      https://nuget.avaloniaui.net/repository/avalonia-nightly/index.json;
+      https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json;
     </RestoreSources>
   </PropertyGroup>
 </Project>
@@ -30,12 +30,12 @@ Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directo
 
 Update your package using Avalonia feed:
 
-![Update](http://i.imgur.com/bhbAF99.png)
+![Update](https://user-images.githubusercontent.com/47110241/197406442-62d5dbfb-0050-4c1e-98ed-eca6d74e77bf.png))
 
 
 # All builds feed
 
-*Every* build (even from PRs and random branches) is getting published to https://nuget.avaloniaui.net/repository/avalonia-all/index.json
+*Every* build (even from PRs and random branches) is getting published to `https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-all/nuget/v3/index.json`
 
 To get the version for a particular build you need to check the build number from the build on Azure Pipelines. Then you can use this build to determine PR package version (or just see the logs on Azure).
 
