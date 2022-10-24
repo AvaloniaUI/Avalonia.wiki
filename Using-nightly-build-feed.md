@@ -9,9 +9,15 @@ If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/re
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
+
 <configuration>
   <packageSources>
-    <add key="AvaloniaCI" value="https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json" />
+    <!-- optional -->
+    <clear />
+    <!-- optional -->
+    <add key="api.nuget.org" value="https://api.nuget.org/v3/index.json" />
+    <!-- nightly feed -->
+    <add key="avalonia-nightly" value="https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-all/nuget/v3/index.json" protocolVersion="3" />
   </packageSources>
 </configuration>
 ```
