@@ -1,6 +1,5 @@
 * [Home](https://github.com/AvaloniaUI/Avalonia/wiki)
 * General
-  * [Runtime Requirements](https://github.com/AvaloniaUI/Avalonia/wiki/Runtime-Requirements)
   * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
