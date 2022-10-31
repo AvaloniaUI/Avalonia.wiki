@@ -5,7 +5,6 @@
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
 * Development
-  * [Build From Source](https://github.com/AvaloniaUI/Avalonia/wiki/Build-Avalonia-from-Source)
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
   * [Hide Console Window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
   * [Remotely Debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
