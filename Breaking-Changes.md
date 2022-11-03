@@ -8,9 +8,19 @@ For more breaking changes in 11.0 release visit [pull request list](https://gith
 
 `Avalonia.Animation`, `Avalonia.Input`, `Avalonia.Interactivity`, `Avalonia.Layout`, `Avalonia.Visuals` and `Avalonia.Styling` assemblies were merged into a `Avalonia.Base` assembly. While API surface wasn't changed, it's still a binary breaking change, and third-party packages needs to be recompiled to work with a new version.
 
-## Avalonia.Themes.Fluent and Default
+## Default theme was renamed to Simple
 
-Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Default` are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
+Now, to include Simple theme, you need to use shorten syntax:
+```
+<App.Styles>
+    <SimpleTheme Mode="Light" />
+</App.Styles>
+```
+StyleInclude with old relative path won't work anymore.
+
+## Avalonia.Themes.Fluent and Simple
+
+Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`) are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
 
 ## Virtual generic methods were removed from API
 
