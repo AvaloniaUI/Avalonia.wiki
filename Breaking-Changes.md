@@ -4,6 +4,21 @@ Breaking changes are sometimes unavoidable. We are trying to deprecate API befor
 
 For more breaking changes in 11.0 release visit [pull request list](https://github.com/AvaloniaUI/Avalonia/pulls?q=is%3Apr+label%3Abreaking-change+closed%3A%3E2020-06-01+).
 
+## Interfaces removed
+
+Many redundant interfaces were removed (see https://github.com/AvaloniaUI/Avalonia/pull/9553). The concrete classes should be used instead:
+
+- `IAvaloniaObject` -> `AvaloniaObject`
+- `IControl` -> `Control`
+- `IInteractive` -> `Interactive`
+- `ILayoutable` -> `Layoutable`
+- `IPanel` -> `Panel`
+- `IStyledElement` -> `StyledElement`
+- `ITemplatedControl` -> `TemplatedControl`
+- `IVisual` -> `Visual`
+
+In a few cases, the interfaces were used to hide less commonly needed functionality, e.g. `IVisual.VisualRoot`: the extension methods should be used, e.g. `control.GetVisualRoot()`.
+
 ## Avalonia package
 
 `Avalonia.Animation`, `Avalonia.Input`, `Avalonia.Interactivity`, `Avalonia.Layout`, `Avalonia.Visuals` and `Avalonia.Styling` assemblies were merged into a `Avalonia.Base` assembly. While API surface wasn't changed, it's still a binary breaking change, and third-party packages needs to be recompiled to work with a new version.
