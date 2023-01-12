@@ -59,6 +59,18 @@ ManagedFileDialog is now a templated control. See [#4615](https://github.com/Ava
 
 When binding to methods, the method must either have no parameters or a single `object` parameter, see [#8905](https://github.com/AvaloniaUI/Avalonia/pull/8905).
 
+## It's not possible to create style setters with activators for the Direct Properties.
+
+Previously it was possible to create a style with activators (pseudoclass or any other dynamic kind of selectors) and put setters on direct properties (including Button.Command, ListBox.Items...). It was causing undefined behavior, as it's not possible to remove value from the direct property if selector doesn't match anymore.
+In 11.0 it's not allowed anymore to create setters for these properties.
+
+## Assemblies with XAML files has changed resource structure
+
+Previously, xaml resources were packed as XML resources in the assembly.
+Now binary format is used.
+Third party libraries with any XAML resources should be recompiled.
+See https://github.com/AvaloniaUI/Avalonia/pull/9949
+
 # 0.9 → 0.10
 
 ## Avalonia Properties
