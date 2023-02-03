@@ -28,7 +28,7 @@ In a few cases, the interfaces were used to hide less commonly needed functional
 Now, to include Simple theme, you need to use shorten syntax:
 ```
 <App.Styles>
-    <SimpleTheme Mode="Light" />
+    <SimpleTheme />
 </App.Styles>
 ```
 StyleInclude with old relative path won't work anymore.
@@ -36,6 +36,9 @@ StyleInclude with old relative path won't work anymore.
 ## Avalonia.Themes.Fluent and Simple
 
 Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`) are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
+
+"Mode" property with Dark/Light values was also removed from the FluentTheme/SimpleTheme.
+Instead, use Application.RequestedThemeVariant. You also can set the same property on Window or ThemeVariantScope.
 
 ## Virtual generic methods were removed from API
 
