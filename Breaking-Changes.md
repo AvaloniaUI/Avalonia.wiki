@@ -44,7 +44,7 @@ Instead, use Application.RequestedThemeVariant. You also can set the same proper
 
 If you wish to use any features of `System.Reactive`, for example to subscribe to observables using the lambda syntax `observable.Subscribe(x => { })` then you must add a dependency on `Avalonia.ReactiveUI` or `System.Reactive` to your application.
 
-Similarly all methods that exposed an `ISubject<T>` had to be removed from the core API as that type is defined in `System.Reactive`. Add a reference to `Avalonia.ReactiveUI` to get these methods back.
+Similarly all extension methods that exposed an `ISubject<T>` had to be removed from the core API as that type is defined in `System.Reactive`. Add a reference to `Avalonia.ReactiveUI` to get these extension methods back.
 
 ## ItemsControl changes
 
