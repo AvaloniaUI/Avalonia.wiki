@@ -40,6 +40,10 @@ Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`)
 "Mode" property with Dark/Light values was also removed from the FluentTheme/SimpleTheme.
 Instead, use Application.RequestedThemeVariant. You also can set the same property on Window or ThemeVariantScope.
 
+## Avalonia core no longer depends on `System.Reactive`
+
+If you wish to use any features of `System.Reactive`, for example to subscribe to observables using the lambda syntax `observable.Subscribe(x => { })` then you must add a dependency on `System.Reactive` to your application.
+
 ## ItemsControl changes
 
 `ItemsControl.VirtualizationMode` was removed. You can control whether virtualization is enabled for a control by changing the panel, e.g.:
