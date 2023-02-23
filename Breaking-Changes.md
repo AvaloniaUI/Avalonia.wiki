@@ -40,6 +40,30 @@ Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`)
 "Mode" property with Dark/Light values was also removed from the FluentTheme/SimpleTheme.
 Instead, use Application.RequestedThemeVariant. You also can set the same property on Window or ThemeVariantScope.
 
+## ItemsControl changes
+
+`ItemsControl.VirtualizationMode` was removed. You can control whether virtualization is enabled for a control by changing the panel, e.g.:
+
+To disable virtualization:
+
+```
+<ItemsControl.ItemsPanel>
+  <ItemsPanelTemplate>
+    <StackPanel/>
+  </ItemsPanelTemplate>
+</ItemsControl.ItemsPanel>
+```
+
+To enable virtualization:
+
+```
+<ItemsControl.ItemsPanel>
+  <ItemsPanelTemplate>
+    <VirtualizingStackPanel/>
+  </ItemsPanelTemplate>
+</ItemsControl.ItemsPanel>
+```
+
 ## Virtual generic methods were removed from API
 
 Methods like OnPropertyChanged do not have generic parameter anymore. See [#7980](https://github.com/AvaloniaUI/Avalonia/pull/7980).
