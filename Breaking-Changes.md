@@ -90,6 +90,11 @@ Because of that, there are two breaking changes:
 1. If you had XamlNameReferenceGenerator used in the project before, it will conflict with build in generator now. Simply delete reference to the XamlNameReferenceGenerator package to avoid conflicts.
 2. If you didn't use XamlNameReferenceGenerator before, now it is used automatically, which might cause compile errors (missing `partial` keyword, for instance). If you want to disable this generator, add `<AvaloniaNameGeneratorIsEnabled>false</AvaloniaNameGeneratorIsEnabled>` to your csproj file.
 
+## Removal of Default/Empty properties from some value types
+
+Default/Empty properties were removed from types like Rect, Point, BoxShadow and others.
+In most cases, please replace it with C# "default" keyword. 
+
 ## Control changes
 
 PointerEntered and PointerExited events were renamed to match UWP/WinUI naming. See [#8396](https://github.com/AvaloniaUI/Avalonia/pull/8396).
