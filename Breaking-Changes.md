@@ -74,6 +74,10 @@ To enable virtualization:
 
 The `Containers` property was removed: use [`ItemsControl.GetRealizedContainers`](https://github.com/AvaloniaUI/Avalonia/blob/ae1fcfed51546b0bd38d67ee9619d3f4b739131e/src/Avalonia.Controls/ItemsControl.cs#L328)
 
+## ItemsRepeater was moved to its own separated package
+
+If you use ItemsRepeater in your project, please include https://www.nuget.org/packages/Avalonia.Controls.ItemsRepeater package
+
 ## Virtual generic methods were removed from API
 
 Methods like OnPropertyChanged do not have generic parameter anymore. See [#7980](https://github.com/AvaloniaUI/Avalonia/pull/7980).
