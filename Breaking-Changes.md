@@ -23,9 +23,25 @@ In a few cases, the interfaces were used to hide less commonly needed functional
 
 `Avalonia.Animation`, `Avalonia.Input`, `Avalonia.Interactivity`, `Avalonia.Layout`, `Avalonia.Visuals` and `Avalonia.Styling` assemblies were merged into a `Avalonia.Base` assembly. While API surface wasn't changed, it's still a binary breaking change, and third-party packages needs to be recompiled to work with a new version.
 
-## Default theme was renamed to Simple
+## Platform implementation members were hidden from the ref-assemblies
 
-Now, to include Simple theme, you need to use shorten syntax:
+Now it's not possible to access platform interfaces (including IWindowImpl, window.PlatformImpl, IWindowingPlatform...).
+Replacement for some missing members:
+- `Window.PlatformImpl.Handle` can be replaced with `Window.TryGetPlatformHandle`.
+- `Window.PlatformImpl.Resized` can be replaced with `Window.Resized` or `Window.SizeChanged`.
+- `Window.PlatformImpl.RenderScaling` can be replaced with `((IRenderRoot)Window).RenderScaling`.
+- If you are missing more API members, please raise an issue so we can discuss possibility of adding new public and stable APIs.
+
+Note, if you are developing a custom Avalonia platform backend, you need to reference non-ref assemblies from the NuGet package directly. It should be kept in mind, that API stability is not guaranteed for these members.
+
+## Avalonia.Themes.Fluent and Avalonia.Themes.Simple themes
+
+Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`) are not a part of the main `Avalonia` NuGet package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
+
+"Mode" property with Dark/Light values was also removed from the FluentTheme/SimpleTheme.
+Instead, use Application.RequestedThemeVariant. You also can set the same property on Window or ThemeVariantScope.
+
+Old Default theme was renamed to SimpleTheme. Now, to include Simple theme, you need to use shorten syntax:
 ```
 <App.Styles>
     <SimpleTheme />
@@ -33,20 +49,13 @@ Now, to include Simple theme, you need to use shorten syntax:
 ```
 StyleInclude with old relative path won't work anymore.
 
-## Avalonia.Themes.Fluent and Simple
-
-Both `Avalonia.Themes.Fluent` and `Avalonia.Themes.Simple` (formally, `Default`) are not a part of the main `Avalonia` nuget package anymore. You need to add a PackageReference to include either of these packages or both. For more details, see [#5593](https://github.com/AvaloniaUI/Avalonia/issues/5593)
-
-"Mode" property with Dark/Light values was also removed from the FluentTheme/SimpleTheme.
-Instead, use Application.RequestedThemeVariant. You also can set the same property on Window or ThemeVariantScope.
-
 ## Avalonia core no longer depends on `System.Reactive`
 
 If you wish to use any features of `System.Reactive`, for example to subscribe to observables using the lambda syntax `observable.Subscribe(x => { })` then you must add a dependency on `Avalonia.ReactiveUI` or `System.Reactive` to your application.
 
 Similarly all extension methods that exposed an `ISubject<T>` had to be removed from the core API as that type is defined in `System.Reactive`. Add a reference to `Avalonia.ReactiveUI` to get these extension methods back.
 
-## ItemsControl changes
+## ItemsControl changes (including all ItemsControl inherited controls, like ListBox or Menus)
 
 `ItemsControl.VirtualizationMode` was removed. You can control whether virtualization is enabled for a control by changing the panel, e.g.:
 
@@ -69,6 +78,9 @@ To enable virtualization:
   </ItemsPanelTemplate>
 </ItemsControl.ItemsPanel>
 ```
+
+`ItemsControl.Items` property is now readonly and works exactly like in WPF/UWP - a collection of item containers.
+To bind a collection to the items control, please use `ItemsControl.ItemsSource`. For more details, see [#10590](https://github.com/AvaloniaUI/Avalonia/pull/10590) [#10831](https://github.com/AvaloniaUI/Avalonia/pull/10831) [#10827](https://github.com/AvaloniaUI/Avalonia/pull/10827) [#11008](https://github.com/AvaloniaUI/Avalonia/pull/11008).
 
 ## ItemContainerGenerator changes
 
@@ -99,14 +111,6 @@ Because of that, there are two breaking changes:
 Default/Empty properties were removed from types like Rect, Point, BoxShadow and others.
 In most cases, please replace it with C# "default" keyword. 
 
-## Control changes
-
-PointerEntered and PointerExited events were renamed to match UWP/WinUI naming. See [#8396](https://github.com/AvaloniaUI/Avalonia/pull/8396).
-
-NumericUpDown.Value is now a decimal property. See [#5981](https://github.com/AvaloniaUI/Avalonia/pull/5981).
-
-ManagedFileDialog is now a templated control. See [#4615](https://github.com/AvaloniaUI/Avalonia/pull/4615).
-
 ## Binding Commands to Methods
 
 When binding to methods, the method must either have no parameters or a single `object` parameter, see [#8905](https://github.com/AvaloniaUI/Avalonia/pull/8905).
@@ -115,6 +119,7 @@ When binding to methods, the method must either have no parameters or a single `
 
 Previously it was possible to create a style with activators (pseudoclass or any other dynamic kind of selectors) and put setters on direct properties (including Button.Command, ListBox.Items...). It was causing undefined behavior, as it's not possible to remove value from the direct property if selector doesn't match anymore.
 In 11.0 it's not allowed anymore to create setters for these properties.
+At the same time, most of the old DirectProperties were converted to the StyledProperty, including Button.Command. Which means, it is possible to style them now.
 
 ## Assemblies with XAML files has changed resource structure
 
@@ -122,6 +127,19 @@ Previously, xaml resources were packed as XML resources in the assembly.
 Now binary format is used.
 Third party libraries with any XAML resources should be recompiled.
 See https://github.com/AvaloniaUI/Avalonia/pull/9949
+
+## Clipboard was moved from Application class to the TopLevel.
+
+To access clipboard methods, please use `window.Clipboard` or `TopLevel.GetTopLevel(control).Clipboard`.
+
+## Control changes
+
+PointerEntered and PointerExited events were renamed to match UWP/WinUI naming. See [#8396](https://github.com/AvaloniaUI/Avalonia/pull/8396).
+
+NumericUpDown.Value is now a decimal property. See [#5981](https://github.com/AvaloniaUI/Avalonia/pull/5981).
+
+ManagedFileDialog is now a templated control. See [#4615](https://github.com/AvaloniaUI/Avalonia/pull/4615).
+
 
 # 0.9 → 0.10
 
