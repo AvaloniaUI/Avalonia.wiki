@@ -3,6 +3,7 @@
   * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
+  * [Telemetry](https://github.com/AvaloniaUI/Avalonia/wiki/Telemetry)
 * Development
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
   * [Hide Console Window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
