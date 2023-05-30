@@ -255,7 +255,13 @@ See #10299 for more information.
 
 ## Locator
 
-The `AvaloniaLocator` is no longer available. Most services which were available via the locator now have alternative methods of access such as `AssetLocator` or `TopLevel.FocusManager`.
+The `AvaloniaLocator` is no longer available. Most services that were available via the locator now have alternative methods of access:
+1. `AssetLocator` is a static class now with all of the old methods.
+2. `IPlatformSettings` was moved to `TopLevel.PlatformSettings` and `Application.PlatformSettings`. Note, it's always preferred to use settings of the specific top level (window) rather than global ones.
+3. `IClipboard` was moved to the `TopLevel.Clipboard`. Note, that `Application.Clipboard` was removed as well.
+3. `PlatformHotkeyConfiguration` was moved to the `PlatformSettings.HotkeyConfiguration`.
+
+ such as `AssetLocator` or `TopLevel.FocusManager`.
 
 Some applications were using the `AvaloniaLocator` as a general-purpose service locator. This was never an intended usage of `AvaloniaLocator` and those application should move to a service locator or DI container designed for the purpose, e.g. [`Splat`](https://www.reactiveui.net/docs/handbook/dependency-inversion/) or `Microsoft.Extensions.DependencyInjection`.
 
