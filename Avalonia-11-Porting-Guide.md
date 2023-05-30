@@ -133,8 +133,9 @@ See #11013 for more information.
 
 The `TopLEvel.PlatformImpl` API is no longer available for controls such as `Window`. The relevant methods have been moved to `TopLevel`, `WindowBase` or `Window` itself:
 
-- `window.PlatformImpl.Handle` becomes `window.TryGetHandle()`
+- `window.PlatformImpl.Handle` becomes `window.TryGetPlatformHandle()`
 - `window.PlatformImpl.BeginMove(e)` becomes `window.BeginMove()`
+- `window.PlatformImpl.Resized` becomes `window.Resized`
 
 ## AssetLoader
 
@@ -209,7 +210,7 @@ control.UpdateLayout();
 
 ## Focus
 
-The focus manager is no longer available via `FocusManager.Instance` and has instead been move to the `TopLevel`:
+The focus manager is no longer available via `FocusManager.Instance` and has instead been moved to the `TopLevel`:
 
 ```csharp
 var focusManager = FocusManager.Instance;
@@ -221,7 +222,7 @@ Becomes:
 var focusManager = TopLevel.GetTopLevel(control).FocusManager;
 ```
 
-In addition the `IFocusManager` API has been changed.
+In addition, the `IFocusManager` API has been changed.
 
 - To get the currently focused element, use `IFocusManager.GetFocusedEleemnt()`
 - To focus a control use `control.Focus()`
