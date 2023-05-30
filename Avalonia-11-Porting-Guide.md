@@ -13,7 +13,7 @@
 
 Avalonia no longer has a dependency on `System.Reactive`. If you're using reactive features, add a package reference to `System.Reactive` to your project.
 
-If you don't need the whole of `System.Reactive` but just want to make a simpla subscription to an `IObservable<T>` you can use the utility class `AnonymousObserver<T>` provided by Avalonia, for example:
+If you don't need the whole of `System.Reactive` but just want to make a simple subscription to an `IObservable<T>` you can use the utility class `AnonymousObserver<T>` provided by Avalonia, for example:
 
 ```csharp
 observable.Subscribe(new AnonymousObserver<string>(() => { /* Code to execute when the observable changes. */ }));
