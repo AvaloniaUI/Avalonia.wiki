@@ -261,8 +261,6 @@ The `AvaloniaLocator` is no longer available. Most services that were available 
 3. `IClipboard` was moved to the `TopLevel.Clipboard`. Note, that `Application.Clipboard` was removed as well.
 4. `PlatformHotkeyConfiguration` was moved to the `PlatformSettings.HotkeyConfiguration`.
 
- such as `AssetLocator` or `TopLevel.FocusManager`.
-
 Some applications were using the `AvaloniaLocator` as a general-purpose service locator. This was never an intended usage of `AvaloniaLocator` and those application should move to a service locator or DI container designed for the purpose, e.g. [`Splat`](https://www.reactiveui.net/docs/handbook/dependency-inversion/) or `Microsoft.Extensions.DependencyInjection`.
 
 ## Miscellaneous/Advanced Scenarios
