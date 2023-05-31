@@ -65,7 +65,7 @@ See #11380 for more information.
 
 ## Views
 
-Views that are in the form of a `.axaml`/`.axaml.cs` (or `.xaml`/`.xaml.cs`) pair now have auto-generated code. To facilitate this:
+Views that are in the form of a `.axaml`/`.axaml.cs` (or `.xaml`/`.xaml.cs`) pair now have auto-generated C# code. To facilitate this:
 
 - Make the class in the .cs file `partial`
 - Remove the `private void InitializeComponent()` method
@@ -73,6 +73,8 @@ Views that are in the form of a `.axaml`/`.axaml.cs` (or `.xaml`/`.xaml.cs`) pai
 - Remove the `this.AttachDevTools()` call from the constructor - `InitializeComponent` now has a parameter which controls whether DevTools is attached in debug mode whose default is `true`
 
 Previously, to find a named control declared in the XAML file, a call to `this.FindControl<T>(string name)` or `this.GetControl<T>(string name)` was needed. This is now unnecessary - controls in the XAML file with a `Name` or `x:Name` attribute will automatically cause a field to be generated in the class to access the named control (as in WPF/UWP etc).
+
+Note, this source generator is available for C# only. For F# nothing was changed.
 
 # ItemsControl
 
