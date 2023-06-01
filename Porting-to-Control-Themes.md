@@ -1,10 +1,10 @@
 # Porting to Control Themes
 
-Avalonia 11.0 has introduced a new concept called Control Themes. In previous versions, control themes were defined by Styles, but there was a problem: it was impossible to override the theme of an indivdual control because the global theme would still be applied. Because of this when you wanted to fully re-theme a control you needed to reset every value set in the globally-applied theme.
+Avalonia 11.0 has introduced a new concept called Control Themes. In previous versions, control themes were defined by styles, but there was a problem: it was impossible to override the theme of an indivdual control because the global theme would still be applied. Because of this when you wanted to fully re-theme a control you needed to reset every value set in the globally-applied theme.
 
 Control themes provide a solution for this. Starting from 11.0, control themes are used for both the Avalonia Fluent and Simple themes, and we recommend that you port any 3rd party themes too. Only a single control theme can apply to any individual control, meaning that styles from the global theme won't "leak" into other themes.
 
-> You're not forced to use control themes, existing style-based themes will continue to work as before
+> You're not forced to use control themes: existing style-based themes will continue to work as before
 
 This guide will assume that you had each style for an individual control in a separate `.axaml` file with a root element of `<Styles>`. For a more detailed look into how this was done for the Avalonia Fluent theme, see the [pull request](https://github.com/AvaloniaUI/Avalonia/pull/8479).
 
