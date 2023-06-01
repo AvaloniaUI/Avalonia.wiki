@@ -88,7 +88,6 @@ Becomes:
       ...
     </Style>
   </ControlTheme>
-
 </Styles>
 ```
 
