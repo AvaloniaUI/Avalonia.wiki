@@ -60,7 +60,7 @@ Becomes
 
 ## Move the Trigger Styles into the ControlTheme
 
-Most control themes will usually have additional styles that apply on some trigger, for example when the button is pressed - when using `<Styles>`, these were usually declared after the base style. With control themes these styles need to be moved into the `<ControlTheme>` itself.
+Most control themes will usually have additional styles that apply on some trigger; for example when the button is pressed. When using `<Styles>`, these were usually declared after the base style but with control themes these styles need to be moved into the `<ControlTheme>` itself.
 
 In addition, the first part of the selector which should be `[ControlType]` must be changed to `^`, the parent selector.
 
@@ -100,7 +100,7 @@ Before Avalonia 11, values set in a XAML template were assigned with `LocalValue
 
 Prevously, a `<Style>` could "reach outside" the control being themed to also affect descendents of the control. This is no longer possible with control themes as their very reason for existence is that they can't "leak through" to other controls.
 
-If you still need to do this, you can still use a `<Style>` which lives outside of a `<ControlTheme>` but there are usually various better options:
+If you still need to do this, you can still use a `<Style>` which lives outside of a `<ControlTheme>` but there are usually better options:
 
 - Check whether the property you want to set on the child control is an inherited property. If it is, you can simply set it on the presenter and it will be inherited
 - One common usage of this pattern was to set the color of a `<Shape>` such as a `<Path>`. Instead use a `<PathIcon>` which uses the inherited `Foreground` property as its `Fill`
