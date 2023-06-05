@@ -259,7 +259,7 @@ See #10299 for more information.
 ## Locator
 
 The `AvaloniaLocator` is no longer available. Most services that were available via the locator now have alternative methods of access:
-1. `AssetLocator` is a static class now with all of the old methods.
+1. `AssetLoader` is a static class now with all of the old methods.
 2. `IPlatformSettings` was moved to `TopLevel.PlatformSettings` and `Application.PlatformSettings`. Note, it's always preferred to use settings of the specific top level (window) rather than global ones.
 3. `IClipboard` was moved to the `TopLevel.Clipboard`. Note, that `Application.Clipboard` was removed as well.
 4. `PlatformHotkeyConfiguration` was moved to the `PlatformSettings.HotkeyConfiguration`.
