@@ -236,6 +236,8 @@ There is currently no event for listening to focus changes on `IFocusManager`. T
 InputElement.GotFocusEvent.Raised.Subscribe(new AnonymousObserver<(object, RoutedEventArgs)>(x => { }));
 ```
 
+The same applied to KeyboardDevice, which isn't accessible anymore. Use the same focus related APIs as a replacement.
+
 See #11407 for more information.
 
 ## Visual Tree
