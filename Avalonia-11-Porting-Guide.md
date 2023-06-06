@@ -8,6 +8,7 @@
   - `Avalonia.Themes.Simple`
 3. Remove the package reference to `XamlNameReferenceGenerator` - Avalonia now includes an inbuilt generator by default
 4. If necessary, update the `<LangVersion>` to at least 9 in order to be able to use init-only properties
+5. If you want the same fonts as in 0.10, also include `Avalonia.Fonts.Inter` package and add `.UseInterFonts()` to the app builder. By default, 11.0 doesn't include any custom fonts.
 
 ## System.Reactive/Observables
 
