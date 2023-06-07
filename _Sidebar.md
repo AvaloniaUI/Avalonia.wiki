@@ -1,7 +1,8 @@
 * [Home](https://github.com/AvaloniaUI/Avalonia/wiki)
 * General
-  * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
+  * [Porting to v11](https://github.com/AvaloniaUI/Avalonia/wiki/Avalonia-11-Porting-Guide)
   * [Porting to Control Themes](https://github.com/AvaloniaUI/Avalonia/wiki/Porting-to-Control-Themes)
+  * [Breaking Changes](https://github.com/AvaloniaUI/Avalonia/wiki/Breaking-Changes)
   * [Projects Using Avalonia](https://github.com/AvaloniaUI/Avalonia/wiki/Projects-that-are-using-Avalonia)
   * [Framework Comparison](https://github.com/AvaloniaUI/Avalonia/wiki/Comparison-of-Avalonia-with-WPF-and-UWP)
   * [Telemetry](https://github.com/AvaloniaUI/Avalonia/wiki/Telemetry)
