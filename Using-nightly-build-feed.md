@@ -42,7 +42,7 @@ Update your package using Avalonia feed:
 
 # All builds feed
 
-*Every* build (even from PRs and random branches) is getting published to `https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-all/nuget/v3/index.json`
+*Every* build (even from PRs and random branches) is getting published to `https://nuget-feed-all.avaloniaui.net/v3/index.json`
 
 To get the version for a particular build you need to check the build number from the build on Azure Pipelines. Then you can use this build to determine PR package version (or just see the logs on Azure).
 
