@@ -1,6 +1,6 @@
 # NuGet Package Sources
 
-To access builds from `master` branch, add `https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json` to your package sources:
+To access builds from `master` branch, add `https://nuget-feed-nightly.avaloniaui.net/v3/index.json` to your package sources:
 
 ![Package sources](https://user-images.githubusercontent.com/47110241/197408094-86181455-3443-411b-bc7c-f71cac9c7012.png)
 
