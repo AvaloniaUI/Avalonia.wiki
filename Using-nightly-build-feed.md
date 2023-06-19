@@ -17,7 +17,7 @@ If you are creating a [`nuget.config`](https://docs.microsoft.com/en-us/nuget/re
     <!-- optional -->
     <add key="api.nuget.org" value="https://api.nuget.org/v3/index.json" />
     <!-- nightly feed -->
-    <add key="avalonia-nightly" value="https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-all/nuget/v3/index.json" protocolVersion="3" />
+    <add key="avalonia-nightly" value="https://nuget-feed-nightly.avaloniaui.net/v3/index.json" protocolVersion="3" />
   </packageSources>
 </configuration>
 ```
@@ -27,7 +27,7 @@ Or, you can use `RestoreSources` from `PropertyGroup`, for example, in [`Directo
 <Project>
   <PropertyGroup>
     <RestoreSources>
-      https://pkgs.dev.azure.com/AvaloniaUI/AvaloniaUI/_packaging/avalonia-nightly/nuget/v3/index.json;
+      https://nuget-feed-nightly.avaloniaui.net/v3/index.json;
     </RestoreSources>
   </PropertyGroup>
 </Project>
