@@ -278,3 +278,4 @@ Some applications were using the `AvaloniaLocator` as a general-purpose service 
 - `IRenderRoot.RenderScaling` has been moved to `TopLevel.RenderScaling`
 - `LightweightObservableBase` and `SingleSubscriberObservableBase` have been made internal. These were utility classes designed for a specific purpose in Avalonia and were not intended to be used by clients as they do not handle certain edge cases. Use the mechanisms provided by `System.Reactive` to create observables, such as `Observable.Create`
 - When binding to methods, the method must either have no parameters or a single object parameter.
+- AppBuilderBase was replaced with AppBuilder.
