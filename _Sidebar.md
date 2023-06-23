@@ -8,7 +8,6 @@
   * [Telemetry](https://github.com/AvaloniaUI/Avalonia/wiki/Telemetry)
 * Development
   * [Nightly builds](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
-  * [Hide Console Window](https://github.com/AvaloniaUI/Avalonia/wiki/Hide-console-window-for-self-contained-.NET-Core-application)
   * [Remotely Debugging](https://github.com/AvaloniaUI/Avalonia/wiki/Remotely-debugging-AvaloniaUI-on-Linux-OSX)
   * [Platform Issues](https://github.com/AvaloniaUI/Avalonia/wiki/Unresolved-platform-support-issues)
   * [Porting code](https://github.com/AvaloniaUI/Avalonia/wiki/Porting-code-from-3rd-party-sources)
