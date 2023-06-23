@@ -15,7 +15,3 @@
   * [Debugging the XAML Compiler](https://github.com/AvaloniaUI/Avalonia/wiki/Debugging-the-XAML-compiler)
   * [ApiCompat](https://github.com/AvaloniaUI/Avalonia/wiki/ApiCompat---Diffs)
   * [Architecture](https://github.com/AvaloniaUI/Avalonia/wiki/High-level-architecture-overview)
-* Discussion
-  * [Wayland Limitations](https://github.com/AvaloniaUI/Avalonia/wiki/Wayland-limitations-that-we-aren't-ready-for)
-  * [Complaints List](https://github.com/AvaloniaUI/Avalonia/wiki/kekekeks's-complaints-list)
-  * [Suggested Names](https://github.com/AvaloniaUI/Avalonia/wiki/Suggested-Names)
