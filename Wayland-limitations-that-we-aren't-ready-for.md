@@ -1,2 +1,0 @@
-- windows can't be manually moved nor resized (`gdk_window_move_resize` is a no-op)
-- Popups have to have a parent and a placement rect inside that parent
