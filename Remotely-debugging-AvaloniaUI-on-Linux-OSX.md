@@ -24,7 +24,7 @@ Enable SSH server:
 
 ### On  Windows machine
 
-On Windows you need [WinSCP](https://linkify.me/bCAOMeO)
+On Windows you need [WinSCP](https://winscp.net/download/WinSCP-5.11.2-Setup.exe)
 
 Connect to your Linux/Mac and select some directory your sources will be uploaded to.
 On the left tab navigate to the directory with your sources on the windows machine.
