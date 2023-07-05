@@ -1,3 +1,10 @@
+Checkout this blog post for up to date details: https://avaloniaui.net/Blog/avalonia-platform-support-why-it-s-simple,ca378b03-fb47-4c34-a347-182acaa43d05
+
+
+_____________
+Outdated:
+
+
 The idea is to split portable (core) and platform-specific (subsystem) code into separate assemblies/packages.
 
 ![diagram](https://i.imgur.com/IshsVKx.png)
