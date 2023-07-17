@@ -40,6 +40,13 @@ Update your package using Avalonia feed:
 ![Update](https://user-images.githubusercontent.com/47110241/197407933-33f65a85-4fe1-45fc-b44c-2b5efbcfdb9e.png)
 
 
+# Debugging
+
+If you need to debug a nightly build by stepping into its source code, add `https://nuget-feed-nightly.avaloniaui.net/api/download/symbols` to your IDE's symbol server settings:
+ - [Visual Studio Symbol Locations](https://learn.microsoft.com/en-us/visualstudio/debugger/specify-symbol-dot-pdb-and-source-files-in-the-visual-studio-debugger?view=vs-2022#configure-location-of-symbol-files-and-loading-options)
+ - [Rider External Symbols](https://www.jetbrains.com/help/rider/Settings_Debugger_Symbols.html)
+
+
 # All builds feed
 
 *Every* build (even from PRs and random branches) is getting published to `https://nuget-feed-all.avaloniaui.net/v3/index.json`
