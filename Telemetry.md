@@ -1,33 +1,31 @@
-From versions 11.0.0-preview 7 and onwards, anonymous telemetry data is collected at build time:
+Starting from version 11.0.0-preview 7, Avalonia has introduced anonymous telemetry collection during builds.
 
-The reason for the telemetry is to allow the team to understand and then focus on the needs of the community. We also plan to use the telemetry system for anonymously sharing crashes or problems with the build tooling.
+## Why are we collecting telemetry? 
+Telemetry informs us about the community's needs. It's a means to make informed decisions to enhance Avalonia based on real-world usage.
 
-Telemetry does not affect applications built with Avalonia it is only at build time that this occurs.
+## Does it affect your applications? 
+No. Telemetry is only active during build time. The applications you build with Avalonia are unaffected.
 
-You may opt out by setting the environment variable `AVALONIA_TELEMETRY_OPTOUT` to `1`.
+## How can you opt-out? 
+Set the environment variable 'AVALONIA_TELEMETRY_OPTOUT' to 1.
 
-
-The following information is collected:
-* where Hash of means the data is anonymised using SHA256.
-
+## What data do we collect? 
+(Note: "Hash of" means data is anonymised using SHA256)
 - Timestamp of the build
-- Hash of Project Name.
-- Output type of the project.
-- Target Framework of the project.
-- Runtime identifier of the project.
-- A unique but anonymous GUID for machine id.
-- Which IDE is being used: VS, VS4Mac, Rider or Cli
-- The version of Avalonia that is being used.
-- The operating system and version and architecture
-- If running on CI the CI Provider, i.e. Azure Devops or Github Actions
+- Hash of Project Name
+- Project's output type, target framework, runtime identifier, and Avalonia version
+Unique, anonymous GUID for machine ID
+- IDE in use: VS, VS4Mac, Rider, or CLI
+- Operating system details: version and architecture
+- If on CI, the CI Provider (e.g., Azure DevOps or GitHub Actions)
 
+## Comparison with other platforms: 
+Our telemetry approach aligns with other popular .NET OSS frameworks, including Uno Platform and WinUI.
 
-The telemetry system is inline with other popular .NET OSS frameworks like Uno Platform and WinUI.
+## Privacy Assurance:
+- **Anonymity**: All data is anonymous, with no personally identifiable information.
+- **Focus**: The data solely pertains to Avalonia UI usage without capturing sensitive information.
+- **Security**: Information is hashed for an added layer of protection.
+- **Storage**: The data is stored in the EU using Microsoft Azure. 
 
-The purpose of this telemetry is to help us better understand how Avalonia UI is being used in the real world so that we can make data-driven decisions to improve the framework.
-
-I want to reassure everyone that the data collected through this telemetry is entirely anonymous, and no personal identifiable information will be collected. The information collected will only pertain to how the Avalonia UI is being used and will not include any sensitive data.
-
-We understand that privacy is a top concern, and we want to assure you that we take this matter seriously. The data collected is hashed, and is intended to give us an understanding of usage numbers and target platforms.
-
-We believe that the addition of telemetry will be a positive step for the Avalonia UI community, as it will provide us with valuable insights that will help us improve the framework and enhance the developer experience.
+We respect and prioritise your privacy. This initiative aims to strengthen the Avalonia UI community by garnering insights for framework improvement and enriching the developer experience. We believe it's a step forward, making Avalonia even better for all its users.
