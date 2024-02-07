@@ -11,4 +11,3 @@ You need Visual Studio 2019 with .NET Core SDK. Install our [extension](https://
 - [Using nightly NuGet feed](https://github.com/AvaloniaUI/Avalonia/wiki/Using-nightly-build-feed)
 - [Building from source](https://github.com/AvaloniaUI/Avalonia/blob/master/Documentation/build.md)
 - [Awesome Avalonia](https://github.com/AvaloniaCommunity/awesome-avalonia)
-- [Previewer issues](https://github.com/AvaloniaUI/Avalonia/wiki/Visual-Studio-Extension-Previewer)
