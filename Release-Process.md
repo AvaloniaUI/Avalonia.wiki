@@ -1,11 +1,11 @@
 Backporting:
-0) Go through PRs with "backport-candidate-*" tags, make sure this list makes sense.
-1) Checkout https://github.com/grokys/avalonia-backport tool from the source code, get github api token.
-2) Checkout stable release branch, like `release/11.0`.
-3) Run backport checrry-picking process to the stable release branch.
-4) Test if everything builds and tests are passing.
-5) Test nightly builds of Avalonia.
-6) Run labeling process and generate changelog. 
+1) Go through PRs with "backport-candidate-*" tags, make sure this list makes sense.
+2) Checkout https://github.com/grokys/avalonia-backport tool from the source code, get github api token.
+3) Checkout stable release branch, like `release/11.0`.
+4) Run backport checrry-picking process to the stable release branch.
+5) Test if everything builds and tests are passing.
+6) Test nightly builds of Avalonia.
+7) Run labeling process and generate changelog. 
 
 Releasing:
 1) Create a branch named `release/11.0.9` for specific minor version.
