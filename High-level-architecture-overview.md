@@ -1,5 +1,4 @@
-Checkout this blog post for up to date details: https://avaloniaui.net/Blog/avalonia-platform-support-why-it-s-simple,ca378b03-fb47-4c34-a347-182acaa43d05
-
+Checkout this blog post for up to date details: https://avaloniaui.net/Blog/avalonia-platform-support-why-it-s-simple
 
 _____________
 Outdated:
