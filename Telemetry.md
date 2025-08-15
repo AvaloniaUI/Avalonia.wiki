@@ -29,3 +29,5 @@ Our telemetry approach aligns with other popular .NET OSS frameworks, including 
 - **Storage**: The data is stored in the EU using Microsoft Azure. 
 
 We respect and prioritise your privacy. This initiative aims to strengthen the Avalonia UI community by garnering insights for framework improvement and enriching the developer experience. We believe it's a step forward, making Avalonia even better for all its users.
+
+We've published the [source-code](https://github.com/AvaloniaUI/Avalonia.BuildServices) to aid those who need to audit the telemetry functionality. 
