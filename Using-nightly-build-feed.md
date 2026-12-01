@@ -47,11 +47,11 @@ If you need to debug a nightly build by stepping into its source code, add `http
  - [Rider External Symbols](https://www.jetbrains.com/help/rider/Settings_Debugger_Symbols.html)
 
 
-# All builds feed
+# Per-PR feeds
 
-*Every* build (even from PRs and random branches) is getting published to `https://nuget-feed-all.avaloniaui.net/v3/index.json`
+*Every* build from pull requests is getting published to `https://nuget-feed-prs.avaloniaui.net/sub/pr-<INSERT_PR_NUMBER_HERE>/v3/index.json`
 
-To get the version for a particular build you need to check the build number from the build on Azure Pipelines. Then you can use this build to determine PR package version (or just see the logs on Azure).
+To get the version for a particular build you need to check the build number that's published as a comment in the relevant PR.
 
-**This feed contains packages with *UNTRUSTED* source code** (basically anyone can create a PR a trigger a build), some make sure to actually read the diff of the corresponding pull request. NuGet packages can contain malicious code even in build-time scripts.
+**This feed contains packages with *UNTRUSTED* source code** (since any 3rd party contributor can create a PR a trigger a build), so you need to make sure to actually read the diff of the corresponding pull request. NuGet packages can contain malicious code even in build-time scripts.
 
